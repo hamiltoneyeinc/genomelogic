@@ -3,8 +3,10 @@ title: "Formal Analysis and Structural Audit of Clinical Variant Classification 
 message: "If you use GenomeLogic, the Lean 4.33.1 proof library, or cspec-lint, please cite this work."
 type: software
 version: "1.0.0"
+doi: "10.5281/zenodo.25349528"
 date-released: "2026-12-17"
 license: MIT
+repository-code: "https://github.com/hamiltoneyeinc/genomelogic"
 authors:
   - family-names: Hamilton
     given-names: Christopher

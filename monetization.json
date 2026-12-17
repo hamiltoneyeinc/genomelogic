@@ -2,9 +2,11 @@
   "paper_id": "genomelogic",
   "track": "OPEN_AUTHORITY_ONLY",
   "release_action": "local_staging",
-  "already_public": false,
+  "already_public": true,
   "patent_hold": false,
   "prize_hold": false,
   "public_repo_root": "/root/publication-kits/20261217-mega-breakthroughs/genomelogic",
-  "outreach_drafts": []
+  "outreach_drafts": [],
+  "live_doi": "10.5281/zenodo.25349528",
+  "live_repo_url": "https://github.com/hamiltoneyeinc/genomelogic"
 }

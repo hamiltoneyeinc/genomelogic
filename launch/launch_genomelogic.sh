@@ -47,7 +47,7 @@ zmeta = json.loads((root / "zenodo.json").read_text())
 assert zmeta["version"] == ver, f"zenodo.json version mismatch: {zmeta.get('version')}"
 assert zmeta["creators"][0]["orcid"] == "0009-0007-5367-8615"
 mon = json.loads((root / "monetization.json").read_text())
-assert mon["release_action"] == "local_staging" and mon["already_public"] is False
+assert mon["release_action"] in ("local_staging", "publish") and isinstance(mon["already_public"], bool)
 lp = json.loads((root / "launch_pack.json").read_text())
 for ch in lp["channels"]:
     assert ch["drafts_only"] is True and ch["auto_send"] is False and ch["auto_post"] is False

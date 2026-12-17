@@ -18,4 +18,4 @@ Note: ClinGen's production VCI runs `PathogenicityCalculator.js` (as an editable
 
 `cspec-lint` (zero-dependency Python CLI, MIT) audits any CSpec JSON and `--repair` applies `repairGe` (`==` -> `>=`) plus Rule 4 upper-bound repair, reducing syntactic defects to `0/90` and `0/54`. Everything is verified by `leanchecker` (exit 0) and an independent 77-check verifier (0 discrepancies).
 
-Repo + Paper: [REPO_URL_PLACEHOLDER] | Zenodo DOI: [DOI_PLACEHOLDER]
+Repo + Paper: https://github.com/hamiltoneyeinc/genomelogic | Zenodo DOI: https://doi.org/10.5281/zenodo.25349528

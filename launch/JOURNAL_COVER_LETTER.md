@@ -13,6 +13,8 @@ As clinical genomics scales automated germline interpretation and prepares for p
 
 All empirical analyses use exclusively de-identified public registries (zero patient PHI) and are accompanied by `cspec-lint`, whose `repairGe` and Rule 4 patches eliminate syntactic non-monotonicity and interval inversions (`0/90` and `0/54`). We confirm that this manuscript is original, has not been published elsewhere, and has no competing financial interests.
 
+An open preprint archive and full Lean 4 / code reproducibility package are available on Zenodo (https://doi.org/10.5281/zenodo.25349528) and GitHub (https://github.com/hamiltoneyeinc/genomelogic).
+
 Sincerely,
 
 Christopher Hamilton, O.D.

@@ -18,5 +18,5 @@ We audited all 260 live RuleSets in the NIH/ClinGen Criteria Specification (CSpe
 
 ## Downloads (Backfill URLs After Owner Approval)
 
-- Preprint PDF: `[DOI_PLACEHOLDER]`
-- GitHub Repository & `cspec-lint` CLI (MIT): `[REPO_URL_PLACEHOLDER]`
+- Preprint PDF: `https://doi.org/10.5281/zenodo.25349528`
+- GitHub Repository & `cspec-lint` CLI (MIT): `https://github.com/hamiltoneyeinc/genomelogic`

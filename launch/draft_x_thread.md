@@ -41,4 +41,4 @@ Across 51,210 pure structured-code ClinVar submissions (out of 6.9M SCVs):
 **Tweet 6/6**
 We formalized 32 theorems in Lean 4.33.1 (`leanchecker` exit 0), reproduced all 77 checks in an independent second implementation (0 discrepancies), and released `cspec-lint` (MIT), whose `--repair` flag eliminates all syntactic defects (`0/90` and `0/54`).
 
-Paper + Lean 4 proofs + CLI: [REPO_URL_PLACEHOLDER] | DOI: [DOI_PLACEHOLDER]
+Paper + Lean 4 proofs + CLI: https://github.com/hamiltoneyeinc/genomelogic | DOI: https://doi.org/10.5281/zenodo.25349528

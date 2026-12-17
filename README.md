@@ -2,7 +2,8 @@
 
 **Formal Analysis and Structural Audit of Clinical Variant Classification Specifications: Non-Monotonicity, Operator-Inversion Defects, and Proxy-Labelled Evidence Double-Counting in NIH/ClinGen and ClinVar**
 
-**Author:** Christopher Hamilton, O.D. (ORCID `0009-0007-5367-8615`)
+**Author:** Christopher Hamilton, O.D. (ORCID `0009-0007-5367-8615`)  
+**Zenodo DOI:** [10.5281/zenodo.25349528](https://doi.org/10.5281/zenodo.25349528) | **Repository:** [https://github.com/hamiltoneyeinc/genomelogic](https://github.com/hamiltoneyeinc/genomelogic)
 
 ## Key Verified Results (December 2026 Pinned Snapshots)
 

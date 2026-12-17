@@ -1,5 +1,4 @@
-lean/.lake/build/
-lean/.lake/packages
+lean/.lake/
 __pycache__/
 *.pyc
 .DS_Store

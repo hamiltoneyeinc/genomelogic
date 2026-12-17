@@ -46,5 +46,7 @@
       "auto_post": false,
       "draft_path": "/root/publication-kits/20261217-mega-breakthroughs/genomelogic/launch/draft_domain_community.md"
     }
-  ]
+  ],
+  "live_doi": "10.5281/zenodo.25349528",
+  "live_repo_url": "https://github.com/hamiltoneyeinc/genomelogic"
 }

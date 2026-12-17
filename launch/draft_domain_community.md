@@ -18,4 +18,4 @@ Sharing a staged preprint and open-source Lean 4.33.1 + Python audit (`GenomeLog
   - **Within-gene stratified missense `PP3 x PM1` dependence (32 matched genes):** `kappa_1/kappa_0 = 0.452 [0.334, 0.714]` (`+1.09` pts), while `984/1,070` (`92.0%`) live `PP3 + PM1` curations sit at or below Pejaver's 4-point ceiling.
   - **`cspec-lint --repair`** fixes all syntactic defects (`0/90` and `0/54`).
 
-Paper + Lean 4 source + `cspec-lint`: [REPO_URL_PLACEHOLDER] | Zenodo DOI: [DOI_PLACEHOLDER]
+Paper + Lean 4 source + `cspec-lint`: https://github.com/hamiltoneyeinc/genomelogic | Zenodo DOI: https://doi.org/10.5281/zenodo.25349528
