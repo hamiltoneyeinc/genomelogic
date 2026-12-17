@@ -1,0 +1,5571 @@
+{
+  "inputs": {
+    "all_svi_rulesets.json": {
+      "bytes": 13277828,
+      "sha256": "6f980c839a204601aa7998ab9920e781eab505cf1f0a0c6aca1c079e69e20b5c"
+    },
+    "erepo_all.tsv": {
+      "bytes": 34327125,
+      "sha256": "2329307ecfce0d7e5df1fbb7fab7e9cce192e3e6b8a2f8fc440ac59788424673"
+    },
+    "submission_summary.txt.gz": {
+      "bytes": 408986056,
+      "sha256": "6ab90edcbad020f9800b4a6cef06d2a1947c1eaed0ff85b44943337b18cf75e3"
+    },
+    "PathogenicityCalculator.js": {
+      "bytes": 11060,
+      "sha256": "e530b781acc8c34034fe57cd0b3ef86fbb0564085539857abbd305983c706797"
+    }
+  },
+  "cspec": {
+    "n_svi_docs": 252,
+    "n_rulesets": 260,
+    "n_main_only": 89,
+    "n_point_only": 53,
+    "n_both": 1,
+    "n_empty": 117,
+    "n_main_total": 90,
+    "n_main_explicit_only": 70,
+    "n_main_partition_fallback": 20,
+    "n_point_total": 54,
+    "point_monotonic_count": 39,
+    "operator_counts": {
+      "==1": 1721,
+      ">=1": 563,
+      ">=2": 676,
+      ">=3": 169,
+      "==2": 229,
+      ">=4": 169,
+      "==3": 6
+    },
+    "n_distinct_main_templates": 23,
+    "level1_syntactic_path_rulesets": 75,
+    "level2_admissible_path_rulesets": 75,
+    "level2_admissible_path_explicit_only": 55,
+    "level2_admissible_path_partition_fallback": 20,
+    "level2_admissible_path_templates": 19,
+    "level2_p_to_vus": 60,
+    "level2_lp_to_vus": 15,
+    "level2_p_to_lp": 0,
+    "level2_ben_rulesets": 7,
+    "level2_ben_templates": 3,
+    "repaired_ge_still_vus": 0,
+    "point_boundary_neg1": {
+      "Likely Benign": 48,
+      "Likely Benign,Uncertain Significance": 6
+    },
+    "point_boundary_examples": {
+      "Likely Benign": [
+        {
+          "gn": "GN001",
+          "title": "Standards and guidelines for the interpretation of sequence variants: a joint consensus recommendation of the American College of Medical Genetics and Genomics and the Association for Molecular Pathology",
+          "ver": "1.0.0",
+          "rs_id": "001",
+          "neg1": [
+            "Likely Benign"
+          ]
+        },
+        {
+          "gn": "GN008",
+          "title": "ClinGen Myeloid Malignancy Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for RUNX1 Version 3.1",
+          "ver": "3.1",
+          "rs_id": "008_nuclear_RUNX1",
+          "neg1": [
+            "Likely Benign"
+          ]
+        },
+        {
+          "gn": "GN071",
+          "title": "ClinGen Coagulation Factor Deficiency Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for F8 Version 2.0",
+          "ver": "2.0",
+          "rs_id": "071_nuclear_F8",
+          "neg1": [
+            "Likely Benign"
+          ]
+        },
+        {
+          "gn": "GN080",
+          "title": "ClinGen Coagulation Factor Deficiency Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for F9 Version 2.1",
+          "ver": "2.1",
+          "rs_id": "080_nuclear_F9",
+          "neg1": [
+            "Likely Benign"
+          ]
+        },
+        {
+          "gn": "GN105",
+          "title": "ClinGen Peroxisomal Disorders Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for ABCD1 Version 1.0",
+          "ver": "1.0",
+          "rs_id": "105_nuclear_ABCD1",
+          "neg1": [
+            "Likely Benign"
+          ]
+        },
+        {
+          "gn": "GN109",
+          "title": "ClinGen Neurofibromatosis and Schwannomatosis Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for NF1 Version 1.0",
+          "ver": "1.0",
+          "rs_id": "109_nuclear_NF1",
+          "neg1": [
+            "Likely Benign"
+          ]
+        },
+        {
+          "gn": "GN112",
+          "title": "ClinGen Potassium Channel Arrhythmia Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for KCNQ1 Version 1.0",
+          "ver": "1.0",
+          "rs_id": "112_nuclear_KCNQ1",
+          "neg1": [
+            "Likely Benign"
+          ]
+        },
+        {
+          "gn": "GN122",
+          "title": "ClinGen Antibody Deficiencies Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for CTLA4 Version 2.0",
+          "ver": "2.0",
+          "rs_id": "122_nuclear_CTLA4",
+          "neg1": [
+            "Likely Benign"
+          ]
+        },
+        {
+          "gn": "GN134",
+          "title": "ClinGen Motile Ciliopathy Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for DNAH5 Version 1.0",
+          "ver": "1.0",
+          "rs_id": "134_nuclear_DNAH5",
+          "neg1": [
+            "Likely Benign"
+          ]
+        },
+        {
+          "gn": "GN141",
+          "title": "ClinGen Antibody Deficiencies Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for PIK3CD Version 1.0",
+          "ver": "1.0",
+          "rs_id": "141_nuclear_PIK3CD",
+          "neg1": [
+            "Likely Benign"
+          ]
+        },
+        {
+          "gn": "GN156",
+          "title": "ClinGen Urea Cycle Disorders Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for OTC Version 1.0",
+          "ver": "1.0",
+          "rs_id": "156_nuclear_OTC",
+          "neg1": [
+            "Likely Benign"
+          ]
+        },
+        {
+          "gn": "GN159",
+          "title": "ClinGen Myeloid Malignancy Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for DDX41 Version 1.0",
+          "ver": "1.0",
+          "rs_id": "159_nuclear_DDX41",
+          "neg1": [
+            "Likely Benign"
+          ]
+        },
+        {
+          "gn": "GN160",
+          "title": "ClinGen Antibody Deficiencies Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for PIK3R1 Version 1.0",
+          "ver": "1.0",
+          "rs_id": "160_nuclear_PIK3R1",
+          "neg1": [
+            "Likely Benign"
+          ]
+        },
+        {
+          "gn": "GN162",
+          "title": "ClinGen Ocular Anterior Segment Disorder Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for PAX6 Version 1.0",
+          "ver": "1.0",
+          "rs_id": "162_nuclear_PAX6",
+          "neg1": [
+            "Likely Benign"
+          ]
+        },
+        {
+          "gn": "GN163",
+          "title": "ClinGen Dopa Decarboxylase (Aromatic L-Amino Acid Decarboxylase) Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for DDC Version 1.0",
+          "ver": "1.0",
+          "rs_id": "163_nuclear_DDC",
+          "neg1": [
+            "Likely Benign"
+          ]
+        }
+      ],
+      "Likely Benign,Uncertain Significance": [
+        {
+          "gn": "GN009",
+          "title": "ClinGen TP53 Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for TP53 Version 2.4",
+          "ver": "2.4",
+          "rs_id": "009_nuclear_TP53",
+          "neg1": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ]
+        },
+        {
+          "gn": "GN019",
+          "title": "ClinGen Glaucoma Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for MYOC Version 2.1",
+          "ver": "2.1",
+          "rs_id": "019_nuclear_MYOC",
+          "neg1": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ]
+        },
+        {
+          "gn": "GN024",
+          "title": "ClinGen DICER1 and miRNA-Processing Gene Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for DICER1 Version 1.5",
+          "ver": "1.5",
+          "rs_id": "024_nuclear_DICER1",
+          "neg1": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ]
+        },
+        {
+          "gn": "GN027",
+          "title": "ClinGen Cerebral Creatine Deficiency Syndromes Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for SLC6A8 Version 2.1",
+          "ver": "2.1",
+          "rs_id": "027_nuclear_SLC6A8",
+          "neg1": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ]
+        },
+        {
+          "gn": "GN104",
+          "title": "ClinGen Glaucoma Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for CYP1B1 Version 2.0",
+          "ver": "2.0",
+          "rs_id": "104_nuclear_CYP1B1",
+          "neg1": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ]
+        },
+        {
+          "gn": "GN125",
+          "title": "ClinGen Pulmonary Hypertension Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for BMPR2 Version 2.0",
+          "ver": "2.0",
+          "rs_id": "125_nuclear_BMPR2",
+          "neg1": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ]
+        }
+      ]
+    },
+    "point_anomalies": [
+      {
+        "gn": "GN009",
+        "title": "ClinGen TP53 Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for TP53 Version 2.4",
+        "ver": "2.4",
+        "rs_id": "009_nuclear_TP53",
+        "overlaps": {
+          "-1": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "0": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "1": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "2": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "3": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "4": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "5": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "6": [
+            "Likely Benign",
+            "Likely Pathogenic"
+          ],
+          "7": [
+            "Likely Benign",
+            "Likely Pathogenic"
+          ],
+          "8": [
+            "Likely Benign",
+            "Likely Pathogenic"
+          ],
+          "9": [
+            "Likely Benign",
+            "Likely Pathogenic"
+          ],
+          "10": [
+            "Likely Benign",
+            "Pathogenic"
+          ],
+          "11": [
+            "Likely Benign",
+            "Pathogenic"
+          ],
+          "12": [
+            "Likely Benign",
+            "Pathogenic"
+          ],
+          "13": [
+            "Likely Benign",
+            "Pathogenic"
+          ],
+          "14": [
+            "Likely Benign",
+            "Pathogenic"
+          ],
+          "15": [
+            "Likely Benign",
+            "Pathogenic"
+          ],
+          "16": [
+            "Likely Benign",
+            "Pathogenic"
+          ]
+        },
+        "gaps": [
+          -6,
+          -5,
+          -4,
+          -3
+        ]
+      },
+      {
+        "gn": "GN019",
+        "title": "ClinGen Glaucoma Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for MYOC Version 2.1",
+        "ver": "2.1",
+        "rs_id": "019_nuclear_MYOC",
+        "overlaps": {
+          "-1": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "0": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "1": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "2": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "3": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "4": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "5": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "6": [
+            "Likely Benign",
+            "Likely Pathogenic"
+          ],
+          "7": [
+            "Likely Benign",
+            "Likely Pathogenic"
+          ],
+          "8": [
+            "Likely Benign",
+            "Likely Pathogenic"
+          ],
+          "9": [
+            "Likely Benign",
+            "Likely Pathogenic"
+          ],
+          "10": [
+            "Likely Benign",
+            "Pathogenic"
+          ],
+          "11": [
+            "Likely Benign",
+            "Pathogenic"
+          ],
+          "12": [
+            "Likely Benign",
+            "Pathogenic"
+          ],
+          "13": [
+            "Likely Benign",
+            "Pathogenic"
+          ],
+          "14": [
+            "Likely Benign",
+            "Pathogenic"
+          ],
+          "15": [
+            "Likely Benign",
+            "Pathogenic"
+          ],
+          "16": [
+            "Likely Benign",
+            "Pathogenic"
+          ]
+        },
+        "gaps": [
+          -6,
+          -5,
+          -4,
+          -3
+        ]
+      },
+      {
+        "gn": "GN024",
+        "title": "ClinGen DICER1 and miRNA-Processing Gene Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for DICER1 Version 1.5",
+        "ver": "1.5",
+        "rs_id": "024_nuclear_DICER1",
+        "overlaps": {
+          "-1": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "0": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "1": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "2": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "3": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "4": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "5": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "6": [
+            "Likely Benign",
+            "Likely Pathogenic"
+          ],
+          "7": [
+            "Likely Benign",
+            "Likely Pathogenic"
+          ],
+          "8": [
+            "Likely Benign",
+            "Likely Pathogenic"
+          ],
+          "9": [
+            "Likely Benign",
+            "Likely Pathogenic"
+          ],
+          "10": [
+            "Likely Benign",
+            "Pathogenic"
+          ],
+          "11": [
+            "Likely Benign",
+            "Pathogenic"
+          ],
+          "12": [
+            "Likely Benign",
+            "Pathogenic"
+          ],
+          "13": [
+            "Likely Benign",
+            "Pathogenic"
+          ],
+          "14": [
+            "Likely Benign",
+            "Pathogenic"
+          ],
+          "15": [
+            "Likely Benign",
+            "Pathogenic"
+          ],
+          "16": [
+            "Likely Benign",
+            "Pathogenic"
+          ]
+        },
+        "gaps": [
+          -6,
+          -5,
+          -4,
+          -3
+        ]
+      },
+      {
+        "gn": "GN027",
+        "title": "ClinGen Cerebral Creatine Deficiency Syndromes Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for SLC6A8 Version 2.1",
+        "ver": "2.1",
+        "rs_id": "027_nuclear_SLC6A8",
+        "overlaps": {
+          "-1": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "0": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "1": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "2": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "3": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "4": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "5": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "6": [
+            "Likely Benign",
+            "Likely Pathogenic"
+          ],
+          "7": [
+            "Likely Benign",
+            "Likely Pathogenic"
+          ],
+          "8": [
+            "Likely Benign",
+            "Likely Pathogenic"
+          ],
+          "9": [
+            "Likely Benign",
+            "Likely Pathogenic"
+          ],
+          "10": [
+            "Likely Benign",
+            "Pathogenic"
+          ],
+          "11": [
+            "Likely Benign",
+            "Pathogenic"
+          ],
+          "12": [
+            "Likely Benign",
+            "Pathogenic"
+          ],
+          "13": [
+            "Likely Benign",
+            "Pathogenic"
+          ],
+          "14": [
+            "Likely Benign",
+            "Pathogenic"
+          ],
+          "15": [
+            "Likely Benign",
+            "Pathogenic"
+          ],
+          "16": [
+            "Likely Benign",
+            "Pathogenic"
+          ]
+        },
+        "gaps": [
+          -6,
+          -5,
+          -4,
+          -3
+        ]
+      },
+      {
+        "gn": "GN104",
+        "title": "ClinGen Glaucoma Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for CYP1B1 Version 2.0",
+        "ver": "2.0",
+        "rs_id": "104_nuclear_CYP1B1",
+        "overlaps": {
+          "-1": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "0": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "1": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "2": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "3": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "4": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "5": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "6": [
+            "Likely Benign",
+            "Likely Pathogenic"
+          ],
+          "7": [
+            "Likely Benign",
+            "Likely Pathogenic"
+          ],
+          "8": [
+            "Likely Benign",
+            "Likely Pathogenic"
+          ],
+          "9": [
+            "Likely Benign",
+            "Likely Pathogenic"
+          ],
+          "10": [
+            "Likely Benign",
+            "Pathogenic"
+          ],
+          "11": [
+            "Likely Benign",
+            "Pathogenic"
+          ],
+          "12": [
+            "Likely Benign",
+            "Pathogenic"
+          ],
+          "13": [
+            "Likely Benign",
+            "Pathogenic"
+          ],
+          "14": [
+            "Likely Benign",
+            "Pathogenic"
+          ],
+          "15": [
+            "Likely Benign",
+            "Pathogenic"
+          ],
+          "16": [
+            "Likely Benign",
+            "Pathogenic"
+          ]
+        },
+        "gaps": [
+          -6,
+          -5,
+          -4,
+          -3
+        ]
+      },
+      {
+        "gn": "GN125",
+        "title": "ClinGen Pulmonary Hypertension Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for BMPR2 Version 2.0",
+        "ver": "2.0",
+        "rs_id": "125_nuclear_BMPR2",
+        "overlaps": {
+          "-1": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "0": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "1": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "2": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "3": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "4": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "5": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "6": [
+            "Likely Benign",
+            "Likely Pathogenic"
+          ],
+          "7": [
+            "Likely Benign",
+            "Likely Pathogenic"
+          ],
+          "8": [
+            "Likely Benign",
+            "Likely Pathogenic"
+          ],
+          "9": [
+            "Likely Benign",
+            "Likely Pathogenic"
+          ],
+          "10": [
+            "Likely Benign",
+            "Pathogenic"
+          ],
+          "11": [
+            "Likely Benign",
+            "Pathogenic"
+          ],
+          "12": [
+            "Likely Benign",
+            "Pathogenic"
+          ],
+          "13": [
+            "Likely Benign",
+            "Pathogenic"
+          ],
+          "14": [
+            "Likely Benign",
+            "Pathogenic"
+          ],
+          "15": [
+            "Likely Benign",
+            "Pathogenic"
+          ],
+          "16": [
+            "Likely Benign",
+            "Pathogenic"
+          ]
+        },
+        "gaps": [
+          -6,
+          -5,
+          -4,
+          -3
+        ]
+      },
+      {
+        "gn": "GN159",
+        "title": "ClinGen Myeloid Malignancy Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for DDX41 Version 1.0",
+        "ver": "1.0",
+        "rs_id": "159_nuclear_DDX41",
+        "overlaps": {
+          "0": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "1": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "2": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "3": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "4": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "5": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "6": [
+            "Likely Benign",
+            "Likely Pathogenic"
+          ],
+          "7": [
+            "Likely Benign",
+            "Likely Pathogenic"
+          ],
+          "8": [
+            "Likely Benign",
+            "Likely Pathogenic"
+          ],
+          "9": [
+            "Likely Benign",
+            "Likely Pathogenic"
+          ],
+          "10": [
+            "Likely Benign",
+            "Pathogenic"
+          ],
+          "11": [
+            "Likely Benign",
+            "Pathogenic"
+          ],
+          "12": [
+            "Likely Benign",
+            "Pathogenic"
+          ],
+          "13": [
+            "Likely Benign",
+            "Pathogenic"
+          ],
+          "14": [
+            "Likely Benign",
+            "Pathogenic"
+          ],
+          "15": [
+            "Likely Benign",
+            "Pathogenic"
+          ],
+          "16": [
+            "Likely Benign",
+            "Pathogenic"
+          ]
+        },
+        "gaps": [
+          -6,
+          -5,
+          -4,
+          -3,
+          -2
+        ]
+      },
+      {
+        "gn": "GN165",
+        "title": "ClinGen X-linked Inherited Retinal Disease Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for CHM Version 1.0",
+        "ver": "1.0",
+        "rs_id": "165_nuclear_CHM",
+        "overlaps": {
+          "0": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "1": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "2": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "3": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "4": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "5": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "6": [
+            "Likely Benign",
+            "Likely Pathogenic"
+          ],
+          "7": [
+            "Likely Benign",
+            "Likely Pathogenic"
+          ],
+          "8": [
+            "Likely Benign",
+            "Likely Pathogenic"
+          ],
+          "9": [
+            "Likely Benign",
+            "Likely Pathogenic"
+          ],
+          "10": [
+            "Likely Benign",
+            "Pathogenic"
+          ],
+          "11": [
+            "Likely Benign",
+            "Pathogenic"
+          ],
+          "12": [
+            "Likely Benign",
+            "Pathogenic"
+          ],
+          "13": [
+            "Likely Benign",
+            "Pathogenic"
+          ],
+          "14": [
+            "Likely Benign",
+            "Pathogenic"
+          ],
+          "15": [
+            "Likely Benign",
+            "Pathogenic"
+          ],
+          "16": [
+            "Likely Benign",
+            "Pathogenic"
+          ]
+        },
+        "gaps": [
+          -6,
+          -5,
+          -4,
+          -3,
+          -2
+        ]
+      },
+      {
+        "gn": "GN180",
+        "title": "ClinGen Limb Girdle Muscular Dystrophy Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for DYSF Version 2.0",
+        "ver": "2.0",
+        "rs_id": "180_nuclear_DYSF",
+        "overlaps": {
+          "0": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "1": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "2": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "3": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "4": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "5": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "6": [
+            "Likely Benign",
+            "Likely Pathogenic"
+          ],
+          "7": [
+            "Likely Benign",
+            "Likely Pathogenic"
+          ],
+          "8": [
+            "Likely Benign",
+            "Likely Pathogenic"
+          ],
+          "9": [
+            "Likely Benign",
+            "Likely Pathogenic"
+          ],
+          "10": [
+            "Likely Benign",
+            "Pathogenic"
+          ],
+          "11": [
+            "Likely Benign",
+            "Pathogenic"
+          ],
+          "12": [
+            "Likely Benign",
+            "Pathogenic"
+          ],
+          "13": [
+            "Likely Benign",
+            "Pathogenic"
+          ],
+          "14": [
+            "Likely Benign",
+            "Pathogenic"
+          ],
+          "15": [
+            "Likely Benign",
+            "Pathogenic"
+          ],
+          "16": [
+            "Likely Benign",
+            "Pathogenic"
+          ]
+        },
+        "gaps": [
+          -6,
+          -5,
+          -4,
+          -3,
+          -2
+        ]
+      },
+      {
+        "gn": "GN184",
+        "title": "ClinGen Limb Girdle Muscular Dystrophy Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for SGCB Version 2.0",
+        "ver": "2.0",
+        "rs_id": "184_nuclear_SGCB",
+        "overlaps": {
+          "0": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "1": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "2": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "3": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "4": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "5": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "6": [
+            "Likely Benign",
+            "Likely Pathogenic"
+          ],
+          "7": [
+            "Likely Benign",
+            "Likely Pathogenic"
+          ],
+          "8": [
+            "Likely Benign",
+            "Likely Pathogenic"
+          ],
+          "9": [
+            "Likely Benign",
+            "Likely Pathogenic"
+          ],
+          "10": [
+            "Likely Benign",
+            "Pathogenic"
+          ],
+          "11": [
+            "Likely Benign",
+            "Pathogenic"
+          ],
+          "12": [
+            "Likely Benign",
+            "Pathogenic"
+          ],
+          "13": [
+            "Likely Benign",
+            "Pathogenic"
+          ],
+          "14": [
+            "Likely Benign",
+            "Pathogenic"
+          ],
+          "15": [
+            "Likely Benign",
+            "Pathogenic"
+          ],
+          "16": [
+            "Likely Benign",
+            "Pathogenic"
+          ]
+        },
+        "gaps": [
+          -6,
+          -5,
+          -4,
+          -3,
+          -2
+        ]
+      },
+      {
+        "gn": "GN185",
+        "title": "ClinGen Limb Girdle Muscular Dystrophy Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for SGCG Version 2.0",
+        "ver": "2.0",
+        "rs_id": "185_nuclear_SGCG",
+        "overlaps": {
+          "0": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "1": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "2": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "3": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "4": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "5": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "6": [
+            "Likely Benign",
+            "Likely Pathogenic"
+          ],
+          "7": [
+            "Likely Benign",
+            "Likely Pathogenic"
+          ],
+          "8": [
+            "Likely Benign",
+            "Likely Pathogenic"
+          ],
+          "9": [
+            "Likely Benign",
+            "Likely Pathogenic"
+          ],
+          "10": [
+            "Likely Benign",
+            "Pathogenic"
+          ],
+          "11": [
+            "Likely Benign",
+            "Pathogenic"
+          ],
+          "12": [
+            "Likely Benign",
+            "Pathogenic"
+          ],
+          "13": [
+            "Likely Benign",
+            "Pathogenic"
+          ],
+          "14": [
+            "Likely Benign",
+            "Pathogenic"
+          ],
+          "15": [
+            "Likely Benign",
+            "Pathogenic"
+          ],
+          "16": [
+            "Likely Benign",
+            "Pathogenic"
+          ]
+        },
+        "gaps": [
+          -6,
+          -5,
+          -4,
+          -3,
+          -2
+        ]
+      },
+      {
+        "gn": "GN186",
+        "title": "ClinGen Limb Girdle Muscular Dystrophy Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for SGCD Version 2.0",
+        "ver": "2.0",
+        "rs_id": "186_nuclear_SGCD",
+        "overlaps": {
+          "0": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "1": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "2": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "3": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "4": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "5": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "6": [
+            "Likely Benign",
+            "Likely Pathogenic"
+          ],
+          "7": [
+            "Likely Benign",
+            "Likely Pathogenic"
+          ],
+          "8": [
+            "Likely Benign",
+            "Likely Pathogenic"
+          ],
+          "9": [
+            "Likely Benign",
+            "Likely Pathogenic"
+          ],
+          "10": [
+            "Likely Benign",
+            "Pathogenic"
+          ],
+          "11": [
+            "Likely Benign",
+            "Pathogenic"
+          ],
+          "12": [
+            "Likely Benign",
+            "Pathogenic"
+          ],
+          "13": [
+            "Likely Benign",
+            "Pathogenic"
+          ],
+          "14": [
+            "Likely Benign",
+            "Pathogenic"
+          ],
+          "15": [
+            "Likely Benign",
+            "Pathogenic"
+          ],
+          "16": [
+            "Likely Benign",
+            "Pathogenic"
+          ]
+        },
+        "gaps": [
+          -6,
+          -5,
+          -4,
+          -3,
+          -2
+        ]
+      },
+      {
+        "gn": "GN187",
+        "title": "ClinGen Limb Girdle Muscular Dystrophy Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for CAPN3 Version 2.0",
+        "ver": "2.0",
+        "rs_id": "187_nuclear_CAPN3",
+        "overlaps": {
+          "0": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "1": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "2": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "3": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "4": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "5": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "6": [
+            "Likely Benign",
+            "Likely Pathogenic"
+          ],
+          "7": [
+            "Likely Benign",
+            "Likely Pathogenic"
+          ],
+          "8": [
+            "Likely Benign",
+            "Likely Pathogenic"
+          ],
+          "9": [
+            "Likely Benign",
+            "Likely Pathogenic"
+          ],
+          "10": [
+            "Likely Benign",
+            "Pathogenic"
+          ],
+          "11": [
+            "Likely Benign",
+            "Pathogenic"
+          ],
+          "12": [
+            "Likely Benign",
+            "Pathogenic"
+          ],
+          "13": [
+            "Likely Benign",
+            "Pathogenic"
+          ],
+          "14": [
+            "Likely Benign",
+            "Pathogenic"
+          ],
+          "15": [
+            "Likely Benign",
+            "Pathogenic"
+          ],
+          "16": [
+            "Likely Benign",
+            "Pathogenic"
+          ]
+        },
+        "gaps": [
+          -6,
+          -5,
+          -4,
+          -3,
+          -2
+        ]
+      },
+      {
+        "gn": "GN188",
+        "title": "ClinGen Limb Girdle Muscular Dystrophy Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for ANO5 Version 2.0",
+        "ver": "2.0",
+        "rs_id": "188_nuclear_ANO5",
+        "overlaps": {
+          "0": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "1": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "2": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "3": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "4": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "5": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "6": [
+            "Likely Benign",
+            "Likely Pathogenic"
+          ],
+          "7": [
+            "Likely Benign",
+            "Likely Pathogenic"
+          ],
+          "8": [
+            "Likely Benign",
+            "Likely Pathogenic"
+          ],
+          "9": [
+            "Likely Benign",
+            "Likely Pathogenic"
+          ],
+          "10": [
+            "Likely Benign",
+            "Pathogenic"
+          ],
+          "11": [
+            "Likely Benign",
+            "Pathogenic"
+          ],
+          "12": [
+            "Likely Benign",
+            "Pathogenic"
+          ],
+          "13": [
+            "Likely Benign",
+            "Pathogenic"
+          ],
+          "14": [
+            "Likely Benign",
+            "Pathogenic"
+          ],
+          "15": [
+            "Likely Benign",
+            "Pathogenic"
+          ],
+          "16": [
+            "Likely Benign",
+            "Pathogenic"
+          ]
+        },
+        "gaps": [
+          -6,
+          -5,
+          -4,
+          -3,
+          -2
+        ]
+      },
+      {
+        "gn": "GN189",
+        "title": "ClinGen Limb Girdle Muscular Dystrophy Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for SGCA Version 2.0",
+        "ver": "2.0",
+        "rs_id": "189_nuclear_SGCA",
+        "overlaps": {
+          "0": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "1": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "2": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "3": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "4": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "5": [
+            "Likely Benign",
+            "Uncertain Significance"
+          ],
+          "6": [
+            "Likely Benign",
+            "Likely Pathogenic"
+          ],
+          "7": [
+            "Likely Benign",
+            "Likely Pathogenic"
+          ],
+          "8": [
+            "Likely Benign",
+            "Likely Pathogenic"
+          ],
+          "9": [
+            "Likely Benign",
+            "Likely Pathogenic"
+          ],
+          "10": [
+            "Likely Benign",
+            "Pathogenic"
+          ],
+          "11": [
+            "Likely Benign",
+            "Pathogenic"
+          ],
+          "12": [
+            "Likely Benign",
+            "Pathogenic"
+          ],
+          "13": [
+            "Likely Benign",
+            "Pathogenic"
+          ],
+          "14": [
+            "Likely Benign",
+            "Pathogenic"
+          ],
+          "15": [
+            "Likely Benign",
+            "Pathogenic"
+          ],
+          "16": [
+            "Likely Benign",
+            "Pathogenic"
+          ]
+        },
+        "gaps": [
+          -6,
+          -5,
+          -4,
+          -3,
+          -2
+        ]
+      }
+    ],
+    "level2_path_witnesses": [
+      {
+        "gn": "GN001",
+        "title": "Standards and guidelines for the interpretation of sequence variants: a joint consensus recommendation of the American College of Medical Genetics and Genomics and the Association for Molecular Pathology",
+        "ver": "1.0.0",
+        "approved": "03-05-2015",
+        "rs_id": "001",
+        "genes": [],
+        "has_empty_app": true,
+        "l2_path": {
+          "base_set": [
+            "PS1",
+            "PVS1"
+          ],
+          "extra": "PM3_Very Strong",
+          "cls_before": "Pathogenic",
+          "cls_after": "VUS",
+          "repaired_before": "Pathogenic",
+          "repaired_after": "Pathogenic",
+          "drop_severity": 2,
+          "size": 2
+        }
+      },
+      {
+        "gn": "GN003",
+        "title": "ClinGen PTEN Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for PTEN Version 3.2",
+        "ver": "3.2",
+        "approved": "2026-04-06T16:10:17.933Z",
+        "rs_id": "003_nuclear_PTEN",
+        "genes": [
+          "PTEN"
+        ],
+        "has_empty_app": false,
+        "l2_path": {
+          "base_set": [
+            "PM6_Very Strong",
+            "PP1_Strong"
+          ],
+          "extra": "PS4_Very Strong",
+          "cls_before": "Pathogenic",
+          "cls_after": "VUS",
+          "repaired_before": "Pathogenic",
+          "repaired_after": "Pathogenic",
+          "drop_severity": 2,
+          "size": 2
+        }
+      },
+      {
+        "gn": "GN006",
+        "title": "ClinGen Phenylketonuria Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for PAH Version 2.1",
+        "ver": "2.1",
+        "approved": "2026-11-03T15:08:38.183Z",
+        "rs_id": "006_nuclear_PAH",
+        "genes": [
+          "PAH"
+        ],
+        "has_empty_app": false,
+        "l2_path": {
+          "base_set": [
+            "PM3_Very Strong",
+            "PP1_Strong"
+          ],
+          "extra": "PVS1",
+          "cls_before": "Pathogenic",
+          "cls_after": "VUS",
+          "repaired_before": "Pathogenic",
+          "repaired_after": "Pathogenic",
+          "drop_severity": 2,
+          "size": 2
+        }
+      },
+      {
+        "gn": "GN010",
+        "title": "ClinGen Lysosomal Diseases Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for GAA Version 2.1",
+        "ver": "2.1",
+        "approved": "2026-12-17T15:19:20.106Z",
+        "rs_id": "010_nuclear_GAA",
+        "genes": [
+          "GAA"
+        ],
+        "has_empty_app": true,
+        "l2_path": {
+          "base_set": [
+            "PS1",
+            "PVS1"
+          ],
+          "extra": "PM3_Very Strong",
+          "cls_before": "Pathogenic",
+          "cls_after": "VUS",
+          "repaired_before": "Pathogenic",
+          "repaired_after": "Pathogenic",
+          "drop_severity": 2,
+          "size": 2
+        }
+      },
+      {
+        "gn": "GN017",
+        "title": "ClinGen Monogenic Diabetes Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for HNF1A Version 3.1",
+        "ver": "3.1",
+        "approved": "2025-10-10T18:20:25.421Z",
+        "rs_id": "017_nuclear_HNF1A",
+        "genes": [
+          "HNF1A"
+        ],
+        "has_empty_app": true,
+        "l2_path": {
+          "base_set": [
+            "PS1",
+            "PVS1"
+          ],
+          "extra": "PM3_Very Strong",
+          "cls_before": "Pathogenic",
+          "cls_after": "VUS",
+          "repaired_before": "Pathogenic",
+          "repaired_after": "Pathogenic",
+          "drop_severity": 2,
+          "size": 2
+        }
+      },
+      {
+        "gn": "GN020",
+        "title": "ClinGen Hereditary Breast, Ovarian and Pancreatic Cancer Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for ATM Version 1.6",
+        "ver": "1.6",
+        "approved": "2026-09-18T16:00:09.268Z",
+        "rs_id": "020_nuclear_ATM",
+        "genes": [
+          "ATM"
+        ],
+        "has_empty_app": true,
+        "l2_path": {
+          "base_set": [
+            "PS1",
+            "PVS1"
+          ],
+          "extra": "PM3_Very Strong",
+          "cls_before": "Pathogenic",
+          "cls_after": "VUS",
+          "repaired_before": "Pathogenic",
+          "repaired_after": "Pathogenic",
+          "drop_severity": 2,
+          "size": 2
+        }
+      },
+      {
+        "gn": "GN021",
+        "title": "ClinGen ACADVL Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for ACADVL Version 2.2",
+        "ver": "2.2",
+        "approved": "2026-07-20T14:32:36.232Z",
+        "rs_id": "021_nuclear_ACADVL",
+        "genes": [
+          "ACADVL"
+        ],
+        "has_empty_app": true,
+        "l2_path": {
+          "base_set": [
+            "PS1",
+            "PVS1"
+          ],
+          "extra": "PM3_Very Strong",
+          "cls_before": "Pathogenic",
+          "cls_after": "VUS",
+          "repaired_before": "Pathogenic",
+          "repaired_after": "Pathogenic",
+          "drop_severity": 2,
+          "size": 2
+        }
+      },
+      {
+        "gn": "GN025",
+        "title": "ClinGen Cerebral Creatine Deficiency Syndromes Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for GATM Version 2.0",
+        "ver": "2.0",
+        "approved": "2024-12-03T14:46:43.532Z",
+        "rs_id": "025_nuclear_GATM",
+        "genes": [
+          "GATM"
+        ],
+        "has_empty_app": false,
+        "l2_path": {
+          "base_set": [
+            "PM3_Very Strong",
+            "PP4_Strong"
+          ],
+          "extra": "PVS1",
+          "cls_before": "Pathogenic",
+          "cls_after": "VUS",
+          "repaired_before": "Pathogenic",
+          "repaired_after": "Pathogenic",
+          "drop_severity": 2,
+          "size": 2
+        }
+      },
+      {
+        "gn": "GN026",
+        "title": "ClinGen Cerebral Creatine Deficiency Syndromes Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for GAMT Version 2.0",
+        "ver": "2.0",
+        "approved": "2024-05-23T13:46:41.768Z",
+        "rs_id": "026_nuclear_GAMT",
+        "genes": [
+          "GAMT"
+        ],
+        "has_empty_app": false,
+        "l2_path": {
+          "base_set": [
+            "PM3_Very Strong",
+            "PP4_Strong"
+          ],
+          "extra": "PVS1",
+          "cls_before": "Pathogenic",
+          "cls_after": "VUS",
+          "repaired_before": "Pathogenic",
+          "repaired_after": "Pathogenic",
+          "drop_severity": 2,
+          "size": 2
+        }
+      },
+      {
+        "gn": "GN032",
+        "title": "ClinGen Rett and Angelman-like Disorders Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for TCF4 Version 6.0",
+        "ver": "6.0",
+        "approved": "2026-05-01T15:06:03.147Z",
+        "rs_id": "032_nuclear_TCF4",
+        "genes": [
+          "TCF4"
+        ],
+        "has_empty_app": false,
+        "l2_path": {
+          "base_set": [
+            "PM5_Strong",
+            "PM6_Very Strong"
+          ],
+          "extra": "PVS1",
+          "cls_before": "Pathogenic",
+          "cls_after": "VUS",
+          "repaired_before": "Pathogenic",
+          "repaired_after": "Pathogenic",
+          "drop_severity": 2,
+          "size": 2
+        }
+      },
+      {
+        "gn": "GN033",
+        "title": "ClinGen Rett and Angelman-like Disorders Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for SLC9A6 Version 6.0",
+        "ver": "6.0",
+        "approved": "2026-05-01T15:09:22.884Z",
+        "rs_id": "033_nuclear_SLC9A6",
+        "genes": [
+          "SLC9A6"
+        ],
+        "has_empty_app": false,
+        "l2_path": {
+          "base_set": [
+            "PM5_Strong",
+            "PM6_Very Strong"
+          ],
+          "extra": "PVS1",
+          "cls_before": "Pathogenic",
+          "cls_after": "VUS",
+          "repaired_before": "Pathogenic",
+          "repaired_after": "Pathogenic",
+          "drop_severity": 2,
+          "size": 2
+        }
+      },
+      {
+        "gn": "GN034",
+        "title": "ClinGen Rett and Angelman-like Disorders Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for CDKL5 Version 6.0",
+        "ver": "6.0",
+        "approved": "2026-05-01T15:12:26.545Z",
+        "rs_id": "034_nuclear_CDKL5",
+        "genes": [
+          "CDKL5"
+        ],
+        "has_empty_app": false,
+        "l2_path": {
+          "base_set": [
+            "PM5_Strong",
+            "PM6_Very Strong"
+          ],
+          "extra": "PVS1",
+          "cls_before": "Pathogenic",
+          "cls_after": "VUS",
+          "repaired_before": "Pathogenic",
+          "repaired_after": "Pathogenic",
+          "drop_severity": 2,
+          "size": 2
+        }
+      },
+      {
+        "gn": "GN035",
+        "title": "ClinGen Rett and Angelman-like Disorders Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for FOXG1 Version 6.0",
+        "ver": "6.0",
+        "approved": "2026-05-01T15:14:08.034Z",
+        "rs_id": "035_nuclear_FOXG1",
+        "genes": [
+          "FOXG1"
+        ],
+        "has_empty_app": false,
+        "l2_path": {
+          "base_set": [
+            "PM5_Strong",
+            "PM6_Very Strong"
+          ],
+          "extra": "PVS1",
+          "cls_before": "Pathogenic",
+          "cls_after": "VUS",
+          "repaired_before": "Pathogenic",
+          "repaired_after": "Pathogenic",
+          "drop_severity": 2,
+          "size": 2
+        }
+      },
+      {
+        "gn": "GN036",
+        "title": "ClinGen Rett and Angelman-like Disorders Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for MECP2 Version 7.0",
+        "ver": "7.0",
+        "approved": "2026-12-02T18:32:12.021Z",
+        "rs_id": "036_nuclear_MECP2",
+        "genes": [
+          "MECP2"
+        ],
+        "has_empty_app": false,
+        "l2_path": {
+          "base_set": [
+            "PP1_Strong",
+            "PVS1"
+          ],
+          "extra": "PM6_Very Strong",
+          "cls_before": "Pathogenic",
+          "cls_after": "VUS",
+          "repaired_before": "Pathogenic",
+          "repaired_after": "Pathogenic",
+          "drop_severity": 2,
+          "size": 2
+        }
+      },
+      {
+        "gn": "GN037",
+        "title": "ClinGen Rett and Angelman-like Disorders Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for UBE3A Version 7.0",
+        "ver": "7.0",
+        "approved": "2026-05-01T15:17:43.438Z",
+        "rs_id": "037_nuclear_UBE3A",
+        "genes": [
+          "UBE3A"
+        ],
+        "has_empty_app": false,
+        "l2_path": {
+          "base_set": [
+            "PP1_Strong",
+            "PVS1"
+          ],
+          "extra": "PM6_Very Strong",
+          "cls_before": "Pathogenic",
+          "cls_after": "VUS",
+          "repaired_before": "Pathogenic",
+          "repaired_after": "Pathogenic",
+          "drop_severity": 2,
+          "size": 2
+        }
+      },
+      {
+        "gn": "GN038",
+        "title": "ClinGen RASopathy Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for SHOC2 Version 2.3",
+        "ver": "2.3",
+        "approved": "2024-12-03T00:07:09.566Z",
+        "rs_id": "038_nuclear_SHOC2",
+        "genes": [
+          "SHOC2"
+        ],
+        "has_empty_app": false,
+        "l2_path": {
+          "base_set": [
+            "PM4",
+            "PM5_Strong"
+          ],
+          "extra": "PM6",
+          "cls_before": "Likely Pathogenic",
+          "cls_after": "VUS",
+          "repaired_before": "Likely Pathogenic",
+          "repaired_after": "Likely Pathogenic",
+          "drop_severity": 1,
+          "size": 2
+        }
+      },
+      {
+        "gn": "GN039",
+        "title": "ClinGen RASopathy Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for NRAS Version 2.3",
+        "ver": "2.3",
+        "approved": "2024-12-03T00:08:03.746Z",
+        "rs_id": "039_nuclear_NRAS",
+        "genes": [
+          "NRAS"
+        ],
+        "has_empty_app": false,
+        "l2_path": {
+          "base_set": [
+            "PM1",
+            "PM5_Strong"
+          ],
+          "extra": "PM4",
+          "cls_before": "Likely Pathogenic",
+          "cls_after": "VUS",
+          "repaired_before": "Likely Pathogenic",
+          "repaired_after": "Likely Pathogenic",
+          "drop_severity": 1,
+          "size": 2
+        }
+      },
+      {
+        "gn": "GN040",
+        "title": "ClinGen RASopathy Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for RAF1 Version 2.3",
+        "ver": "2.3",
+        "approved": "2024-12-03T02:17:30.288Z",
+        "rs_id": "040_nuclear_RAF1",
+        "genes": [
+          "RAF1"
+        ],
+        "has_empty_app": false,
+        "l2_path": {
+          "base_set": [
+            "PM1",
+            "PM5_Strong"
+          ],
+          "extra": "PM4",
+          "cls_before": "Likely Pathogenic",
+          "cls_after": "VUS",
+          "repaired_before": "Likely Pathogenic",
+          "repaired_after": "Likely Pathogenic",
+          "drop_severity": 1,
+          "size": 2
+        }
+      },
+      {
+        "gn": "GN041",
+        "title": "ClinGen RASopathy Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for SOS1 Version 2.3",
+        "ver": "2.3",
+        "approved": "2024-12-03T02:19:15.101Z",
+        "rs_id": "041_nuclear_SOS1",
+        "genes": [
+          "SOS1"
+        ],
+        "has_empty_app": false,
+        "l2_path": {
+          "base_set": [
+            "PM4",
+            "PM5_Strong"
+          ],
+          "extra": "PM6",
+          "cls_before": "Likely Pathogenic",
+          "cls_after": "VUS",
+          "repaired_before": "Likely Pathogenic",
+          "repaired_after": "Likely Pathogenic",
+          "drop_severity": 1,
+          "size": 2
+        }
+      },
+      {
+        "gn": "GN042",
+        "title": "ClinGen RASopathy Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for SOS2 Version 2.3",
+        "ver": "2.3",
+        "approved": "2024-12-03T02:39:48.842Z",
+        "rs_id": "042_nuclear_SOS2",
+        "genes": [
+          "SOS2"
+        ],
+        "has_empty_app": false,
+        "l2_path": {
+          "base_set": [
+            "PM4",
+            "PM5_Strong"
+          ],
+          "extra": "PM6",
+          "cls_before": "Likely Pathogenic",
+          "cls_after": "VUS",
+          "repaired_before": "Likely Pathogenic",
+          "repaired_after": "Likely Pathogenic",
+          "drop_severity": 1,
+          "size": 2
+        }
+      },
+      {
+        "gn": "GN043",
+        "title": "ClinGen RASopathy Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for PTPN11 Version 2.3",
+        "ver": "2.3",
+        "approved": "2024-12-03T02:44:48.634Z",
+        "rs_id": "043_nuclear_PTPN11",
+        "genes": [
+          "PTPN11"
+        ],
+        "has_empty_app": false,
+        "l2_path": {
+          "base_set": [
+            "PM1",
+            "PM5_Strong"
+          ],
+          "extra": "PM4",
+          "cls_before": "Likely Pathogenic",
+          "cls_after": "VUS",
+          "repaired_before": "Likely Pathogenic",
+          "repaired_after": "Likely Pathogenic",
+          "drop_severity": 1,
+          "size": 2
+        }
+      },
+      {
+        "gn": "GN044",
+        "title": "ClinGen RASopathy Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for KRAS Version 2.3",
+        "ver": "2.3",
+        "approved": "2024-12-03T02:47:47.231Z",
+        "rs_id": "044_nuclear_KRAS",
+        "genes": [
+          "KRAS"
+        ],
+        "has_empty_app": false,
+        "l2_path": {
+          "base_set": [
+            "PM1",
+            "PM5_Strong"
+          ],
+          "extra": "PM4",
+          "cls_before": "Likely Pathogenic",
+          "cls_after": "VUS",
+          "repaired_before": "Likely Pathogenic",
+          "repaired_after": "Likely Pathogenic",
+          "drop_severity": 1,
+          "size": 2
+        }
+      },
+      {
+        "gn": "GN045",
+        "title": "ClinGen RASopathy Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for MAP2K1 Version 2.3",
+        "ver": "2.3",
+        "approved": "2024-12-03T02:50:14.122Z",
+        "rs_id": "045_nuclear_MAP2K1",
+        "genes": [
+          "MAP2K1"
+        ],
+        "has_empty_app": false,
+        "l2_path": {
+          "base_set": [
+            "PM1",
+            "PM5_Strong"
+          ],
+          "extra": "PM4",
+          "cls_before": "Likely Pathogenic",
+          "cls_after": "VUS",
+          "repaired_before": "Likely Pathogenic",
+          "repaired_after": "Likely Pathogenic",
+          "drop_severity": 1,
+          "size": 2
+        }
+      },
+      {
+        "gn": "GN046",
+        "title": "ClinGen RASopathy Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for HRAS Version 2.3",
+        "ver": "2.3",
+        "approved": "2024-12-03T02:51:32.326Z",
+        "rs_id": "046_nuclear_HRAS",
+        "genes": [
+          "HRAS"
+        ],
+        "has_empty_app": false,
+        "l2_path": {
+          "base_set": [
+            "PM1",
+            "PM5_Strong"
+          ],
+          "extra": "PM4",
+          "cls_before": "Likely Pathogenic",
+          "cls_after": "VUS",
+          "repaired_before": "Likely Pathogenic",
+          "repaired_after": "Likely Pathogenic",
+          "drop_severity": 1,
+          "size": 2
+        }
+      },
+      {
+        "gn": "GN047",
+        "title": "ClinGen RASopathy Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for RIT1 Version 2.3",
+        "ver": "2.3",
+        "approved": "2024-12-03T02:53:04.749Z",
+        "rs_id": "047_nuclear_RIT1",
+        "genes": [
+          "RIT1"
+        ],
+        "has_empty_app": false,
+        "l2_path": {
+          "base_set": [
+            "PM1",
+            "PM5_Strong"
+          ],
+          "extra": "PM4",
+          "cls_before": "Likely Pathogenic",
+          "cls_after": "VUS",
+          "repaired_before": "Likely Pathogenic",
+          "repaired_after": "Likely Pathogenic",
+          "drop_severity": 1,
+          "size": 2
+        }
+      },
+      {
+        "gn": "GN048",
+        "title": "ClinGen RASopathy Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for MAP2K2 Version 2.3",
+        "ver": "2.3",
+        "approved": "2024-12-03T02:42:18.288Z",
+        "rs_id": "048_nuclear_MAP2K2",
+        "genes": [
+          "MAP2K2"
+        ],
+        "has_empty_app": false,
+        "l2_path": {
+          "base_set": [
+            "PM1",
+            "PM5_Strong"
+          ],
+          "extra": "PM4",
+          "cls_before": "Likely Pathogenic",
+          "cls_after": "VUS",
+          "repaired_before": "Likely Pathogenic",
+          "repaired_after": "Likely Pathogenic",
+          "drop_severity": 1,
+          "size": 2
+        }
+      },
+      {
+        "gn": "GN049",
+        "title": "ClinGen RASopathy Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for BRAF Version 2.3",
+        "ver": "2.3",
+        "approved": "2024-12-03T02:25:53.978Z",
+        "rs_id": "049_nuclear_BRAF",
+        "genes": [
+          "BRAF"
+        ],
+        "has_empty_app": false,
+        "l2_path": {
+          "base_set": [
+            "PM1",
+            "PM5_Strong"
+          ],
+          "extra": "PM4",
+          "cls_before": "Likely Pathogenic",
+          "cls_after": "VUS",
+          "repaired_before": "Likely Pathogenic",
+          "repaired_after": "Likely Pathogenic",
+          "drop_severity": 1,
+          "size": 2
+        }
+      },
+      {
+        "gn": "GN067",
+        "title": "ClinGen Epilepsy Sodium Channel Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for SCN1A Version 2.0",
+        "ver": "2.0",
+        "approved": "2025-01-07T15:43:33.009Z",
+        "rs_id": "067_nuclear_SCN1A",
+        "genes": [
+          "SCN1A"
+        ],
+        "has_empty_app": false,
+        "l2_path": {
+          "base_set": [
+            "PM5_Strong",
+            "PS2_Very Strong"
+          ],
+          "extra": "PS4_Very Strong",
+          "cls_before": "Pathogenic",
+          "cls_after": "VUS",
+          "repaired_before": "Pathogenic",
+          "repaired_after": "Pathogenic",
+          "drop_severity": 2,
+          "size": 2
+        }
+      },
+      {
+        "gn": "GN069",
+        "title": "ClinGen Epilepsy Sodium Channel Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for SCN3A Version 2.1",
+        "ver": "2.1",
+        "approved": "2025-04-28T13:24:10.476Z",
+        "rs_id": "069_nuclear_SCN3A",
+        "genes": [
+          "SCN3A"
+        ],
+        "has_empty_app": false,
+        "l2_path": {
+          "base_set": [
+            "PM5_Strong",
+            "PS2_Very Strong"
+          ],
+          "extra": "PS4_Very Strong",
+          "cls_before": "Pathogenic",
+          "cls_after": "VUS",
+          "repaired_before": "Pathogenic",
+          "repaired_after": "Pathogenic",
+          "drop_severity": 2,
+          "size": 2
+        }
+      },
+      {
+        "gn": "GN070",
+        "title": "ClinGen Epilepsy Sodium Channel Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for SCN8A Version 2.0",
+        "ver": "2.0",
+        "approved": "2025-01-07T15:49:01.714Z",
+        "rs_id": "070_nuclear_SCN8A",
+        "genes": [
+          "SCN8A"
+        ],
+        "has_empty_app": false,
+        "l2_path": {
+          "base_set": [
+            "PM5_Strong",
+            "PS2_Very Strong"
+          ],
+          "extra": "PS4_Very Strong",
+          "cls_before": "Pathogenic",
+          "cls_after": "VUS",
+          "repaired_before": "Pathogenic",
+          "repaired_after": "Pathogenic",
+          "drop_severity": 2,
+          "size": 2
+        }
+      },
+      {
+        "gn": "GN076",
+        "title": "ClinGen Epilepsy Sodium Channel Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for SCN1B Version 2.0",
+        "ver": "2.0",
+        "approved": "2025-01-07T15:50:02.947Z",
+        "rs_id": "076_nuclear_SCN1B",
+        "genes": [
+          "SCN1B"
+        ],
+        "has_empty_app": false,
+        "l2_path": {
+          "base_set": [
+            "PM3_Very Strong",
+            "PM5_Strong"
+          ],
+          "extra": "PS2_Very Strong",
+          "cls_before": "Pathogenic",
+          "cls_after": "VUS",
+          "repaired_before": "Pathogenic",
+          "repaired_after": "Pathogenic",
+          "drop_severity": 2,
+          "size": 2
+        }
+      },
+      {
+        "gn": "GN077",
+        "title": "ClinGen Hereditary Breast, Ovarian and Pancreatic Cancer Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for PALB2 Version 1.3",
+        "ver": "1.3",
+        "approved": "2026-09-18T16:00:30.869Z",
+        "rs_id": "077_nuclear_PALB2",
+        "genes": [
+          "PALB2"
+        ],
+        "has_empty_app": true,
+        "l2_path": {
+          "base_set": [
+            "PS1",
+            "PVS1"
+          ],
+          "extra": "PM3_Very Strong",
+          "cls_before": "Pathogenic",
+          "cls_after": "VUS",
+          "repaired_before": "Pathogenic",
+          "repaired_after": "Pathogenic",
+          "drop_severity": 2,
+          "size": 2
+        }
+      },
+      {
+        "gn": "GN078",
+        "title": "ClinGen VHL Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for VHL Version 1.1",
+        "ver": "1.1",
+        "approved": "2025-01-10T22:36:48.784Z",
+        "rs_id": "078_nuclear_VHL",
+        "genes": [
+          "VHL"
+        ],
+        "has_empty_app": false,
+        "l2_path": {
+          "base_set": [
+            "PP1_Strong",
+            "PS2_Very Strong"
+          ],
+          "extra": "PS4_Very Strong",
+          "cls_before": "Pathogenic",
+          "cls_after": "VUS",
+          "repaired_before": "Pathogenic",
+          "repaired_after": "Pathogenic",
+          "drop_severity": 2,
+          "size": 2
+        }
+      },
+      {
+        "gn": "GN079",
+        "title": "ClinGen Platelet Disorders Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for GP1BA Version 1.1",
+        "ver": "1.1",
+        "approved": "2025-09-29T16:58:32.985Z",
+        "rs_id": "079_nuclear_GP1BA",
+        "genes": [
+          "GP1BA"
+        ],
+        "has_empty_app": true,
+        "l2_path": {
+          "base_set": [
+            "PS1",
+            "PVS1"
+          ],
+          "extra": "PM3_Very Strong",
+          "cls_before": "Pathogenic",
+          "cls_after": "VUS",
+          "repaired_before": "Pathogenic",
+          "repaired_after": "Pathogenic",
+          "drop_severity": 2,
+          "size": 2
+        }
+      },
+      {
+        "gn": "GN081",
+        "title": "ClinGen von Willebrand Disease  Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for VWF Version 1.0",
+        "ver": "1.0",
+        "approved": "2024-07-09T13:42:11.153Z",
+        "rs_id": "081_nuclear_VWF",
+        "genes": [
+          "VWF"
+        ],
+        "has_empty_app": false,
+        "l2_path": {
+          "base_set": [
+            "PS1",
+            "PS2_Very Strong"
+          ],
+          "extra": "PS4_Very Strong",
+          "cls_before": "Pathogenic",
+          "cls_after": "VUS",
+          "repaired_before": "Pathogenic",
+          "repaired_after": "Pathogenic",
+          "drop_severity": 2,
+          "size": 2
+        }
+      },
+      {
+        "gn": "GN082",
+        "title": "ClinGen Platelet Disorders Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for GP1BB Version 1.1",
+        "ver": "1.1",
+        "approved": "2025-09-29T16:59:02.440Z",
+        "rs_id": "082_nuclear_GP1BB",
+        "genes": [
+          "GP1BB"
+        ],
+        "has_empty_app": true,
+        "l2_path": {
+          "base_set": [
+            "PS1",
+            "PVS1"
+          ],
+          "extra": "PM3_Very Strong",
+          "cls_before": "Pathogenic",
+          "cls_after": "VUS",
+          "repaired_before": "Pathogenic",
+          "repaired_after": "Pathogenic",
+          "drop_severity": 2,
+          "size": 2
+        }
+      },
+      {
+        "gn": "GN083",
+        "title": "ClinGen Platelet Disorders Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for GP9 Version 1.1",
+        "ver": "1.1",
+        "approved": "2025-09-29T16:59:32.638Z",
+        "rs_id": "083_nuclear_GP9",
+        "genes": [
+          "GP9"
+        ],
+        "has_empty_app": true,
+        "l2_path": {
+          "base_set": [
+            "PS1",
+            "PVS1"
+          ],
+          "extra": "PM3_Very Strong",
+          "cls_before": "Pathogenic",
+          "cls_after": "VUS",
+          "repaired_before": "Pathogenic",
+          "repaired_after": "Pathogenic",
+          "drop_severity": 2,
+          "size": 2
+        }
+      },
+      {
+        "gn": "GN084",
+        "title": "ClinGen Thrombosis Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for SERPINC1 Version 1.1",
+        "ver": "1.1",
+        "approved": "2025-02-07T20:15:32.135Z",
+        "rs_id": "084_nuclear_SERPINC1",
+        "genes": [
+          "SERPINC1"
+        ],
+        "has_empty_app": false,
+        "l2_path": {
+          "base_set": [
+            "PP1_Strong",
+            "PS2_Very Strong"
+          ],
+          "extra": "PS4_Very Strong",
+          "cls_before": "Pathogenic",
+          "cls_after": "VUS",
+          "repaired_before": "Pathogenic",
+          "repaired_after": "Pathogenic",
+          "drop_severity": 2,
+          "size": 2
+        }
+      },
+      {
+        "gn": "GN085",
+        "title": "ClinGen Monogenic Diabetes Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for HNF4A Version 4.0",
+        "ver": "4.0",
+        "approved": "2025-10-10T18:20:02.676Z",
+        "rs_id": "085_nuclear_HNF4A",
+        "genes": [
+          "HNF4A"
+        ],
+        "has_empty_app": true,
+        "l2_path": {
+          "base_set": [
+            "PS1",
+            "PVS1"
+          ],
+          "extra": "PM3_Very Strong",
+          "cls_before": "Pathogenic",
+          "cls_after": "VUS",
+          "repaired_before": "Pathogenic",
+          "repaired_after": "Pathogenic",
+          "drop_severity": 2,
+          "size": 2
+        }
+      },
+      {
+        "gn": "GN086",
+        "title": "ClinGen Monogenic Diabetes Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for GCK Version 3.1",
+        "ver": "3.1",
+        "approved": "2025-10-10T18:22:12.687Z",
+        "rs_id": "086_nuclear_GCK",
+        "genes": [
+          "GCK"
+        ],
+        "has_empty_app": true,
+        "l2_path": {
+          "base_set": [
+            "PS1",
+            "PVS1"
+          ],
+          "extra": "PM3_Very Strong",
+          "cls_before": "Pathogenic",
+          "cls_after": "VUS",
+          "repaired_before": "Pathogenic",
+          "repaired_after": "Pathogenic",
+          "drop_severity": 2,
+          "size": 2
+        }
+      },
+      {
+        "gn": "GN087",
+        "title": "ClinGen RASopathy Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for MRAS Version 1.4",
+        "ver": "1.4",
+        "approved": "2024-12-03T03:17:24.937Z",
+        "rs_id": "087_nuclear_MRAS",
+        "genes": [
+          "MRAS"
+        ],
+        "has_empty_app": false,
+        "l2_path": {
+          "base_set": [
+            "PM1",
+            "PM5_Strong"
+          ],
+          "extra": "PM4",
+          "cls_before": "Likely Pathogenic",
+          "cls_after": "VUS",
+          "repaired_before": "Likely Pathogenic",
+          "repaired_after": "Likely Pathogenic",
+          "drop_severity": 1,
+          "size": 2
+        }
+      },
+      {
+        "gn": "GN088",
+        "title": "ClinGen Severe Combined Immunodeficiency Disease  Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for RMRP Version 1.3",
+        "ver": "1.3",
+        "approved": "2026-05-01T12:18:03.067Z",
+        "rs_id": "088_nuclear_RMRP",
+        "genes": [
+          "RMRP"
+        ],
+        "has_empty_app": false,
+        "l2_path": {
+          "base_set": [
+            "PM1_Strong",
+            "PM3_Very Strong"
+          ],
+          "extra": "PS2_Very Strong",
+          "cls_before": "Pathogenic",
+          "cls_after": "VUS",
+          "repaired_before": "Pathogenic",
+          "repaired_after": "Pathogenic",
+          "drop_severity": 2,
+          "size": 2
+        }
+      },
+      {
+        "gn": "GN089",
+        "title": "ClinGen InSiGHT Hereditary Colorectal Cancer/Polyposis Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for APC Version 2.1",
+        "ver": "2.1",
+        "approved": "2023-11-24T13:46:56.766Z",
+        "rs_id": "089_nuclear_APC",
+        "genes": [
+          "APC"
+        ],
+        "has_empty_app": false,
+        "l2_path": {
+          "base_set": [
+            "PP1_Strong",
+            "PS2_Very Strong"
+          ],
+          "extra": "PS3_Very Strong",
+          "cls_before": "Pathogenic",
+          "cls_after": "VUS",
+          "repaired_before": "Pathogenic",
+          "repaired_after": "Pathogenic",
+          "drop_severity": 2,
+          "size": 2
+        }
+      },
+      {
+        "gn": "GN090",
+        "title": "ClinGen von Willebrand Disease  Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for VWF Version 1.0",
+        "ver": "1.0",
+        "approved": "2024-07-09T13:43:00.828Z",
+        "rs_id": "090_nuclear_VWF",
+        "genes": [
+          "VWF"
+        ],
+        "has_empty_app": false,
+        "l2_path": {
+          "base_set": [
+            "PM3_Very Strong",
+            "PP1_Strong"
+          ],
+          "extra": "PS2_Very Strong",
+          "cls_before": "Pathogenic",
+          "cls_after": "VUS",
+          "repaired_before": "Pathogenic",
+          "repaired_after": "Pathogenic",
+          "drop_severity": 2,
+          "size": 2
+        }
+      },
+      {
+        "gn": "GN091",
+        "title": "ClinGen Lysosomal Diseases Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for IDUA Version 1.2",
+        "ver": "1.2",
+        "approved": "2026-01-23T15:06:25.630Z",
+        "rs_id": "091_nuclear_IDUA",
+        "genes": [
+          "IDUA"
+        ],
+        "has_empty_app": true,
+        "l2_path": {
+          "base_set": [
+            "PS1",
+            "PVS1"
+          ],
+          "extra": "PM3_Very Strong",
+          "cls_before": "Pathogenic",
+          "cls_after": "VUS",
+          "repaired_before": "Pathogenic",
+          "repaired_after": "Pathogenic",
+          "drop_severity": 2,
+          "size": 2
+        }
+      },
+      {
+        "gn": "GN094",
+        "title": "ClinGen RASopathy Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for LZTR1 Version 1.3",
+        "ver": "1.3",
+        "approved": "2024-12-03T02:21:56.105Z",
+        "rs_id": "094_nuclear_LZTR1",
+        "genes": [
+          "LZTR1"
+        ],
+        "has_empty_app": false,
+        "l2_path": {
+          "base_set": [
+            "PM3_Very Strong",
+            "PM5_Strong"
+          ],
+          "extra": "PS2_Very Strong",
+          "cls_before": "Pathogenic",
+          "cls_after": "VUS",
+          "repaired_before": "Pathogenic",
+          "repaired_after": "Pathogenic",
+          "drop_severity": 2,
+          "size": 2
+        }
+      },
+      {
+        "gn": "GN106",
+        "title": "ClinGen X-linked Inherited Retinal Disease Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for RPGR Version 1.0",
+        "ver": "1.0",
+        "approved": "2025-05-16T14:03:00.945Z",
+        "rs_id": "106_nuclear_RPGR",
+        "genes": [
+          "RPGR"
+        ],
+        "has_empty_app": false,
+        "l2_path": {
+          "base_set": [
+            "PM4_Strong",
+            "PS2_Very Strong"
+          ],
+          "extra": "PS4_Very Strong",
+          "cls_before": "Pathogenic",
+          "cls_after": "VUS",
+          "repaired_before": "Pathogenic",
+          "repaired_after": "Pathogenic",
+          "drop_severity": 2,
+          "size": 2
+        }
+      },
+      {
+        "gn": "GN113",
+        "title": "ClinGen Severe Combined Immunodeficiency Disease  Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for FOXN1 Version 2.3",
+        "ver": "2.3",
+        "approved": "2026-06-01T14:49:02.025Z",
+        "rs_id": "113_nuclear_FOXN1",
+        "genes": [
+          "FOXN1"
+        ],
+        "has_empty_app": false,
+        "l2_path": {
+          "base_set": [
+            "PM3_Very Strong",
+            "PM5_Strong"
+          ],
+          "extra": "PS2_Very Strong",
+          "cls_before": "Pathogenic",
+          "cls_after": "VUS",
+          "repaired_before": "Pathogenic",
+          "repaired_after": "Pathogenic",
+          "drop_severity": 2,
+          "size": 2
+        }
+      },
+      {
+        "gn": "GN114",
+        "title": "ClinGen Severe Combined Immunodeficiency Disease  Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for ADA Version 2.2",
+        "ver": "2.2",
+        "approved": "2026-07-17T12:21:57.384Z",
+        "rs_id": "114_nuclear_ADA",
+        "genes": [
+          "ADA"
+        ],
+        "has_empty_app": false,
+        "l2_path": {
+          "base_set": [
+            "PM1_Strong",
+            "PM3_Very Strong"
+          ],
+          "extra": "PS2_Very Strong",
+          "cls_before": "Pathogenic",
+          "cls_after": "VUS",
+          "repaired_before": "Pathogenic",
+          "repaired_after": "Pathogenic",
+          "drop_severity": 2,
+          "size": 2
+        }
+      },
+      {
+        "gn": "GN115",
+        "title": "ClinGen InSiGHT Hereditary Colorectal Cancer/Polyposis Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for MLH1 Version 2.0",
+        "ver": "2.0",
+        "approved": "2026-03-05T11:11:43.399Z",
+        "rs_id": "115_nuclear_MLH1",
+        "genes": [
+          "MLH1"
+        ],
+        "has_empty_app": true,
+        "l2_path": {
+          "base_set": [
+            "PS1",
+            "PVS1"
+          ],
+          "extra": "PM3_Very Strong",
+          "cls_before": "Pathogenic",
+          "cls_after": "VUS",
+          "repaired_before": "Pathogenic",
+          "repaired_after": "Pathogenic",
+          "drop_severity": 2,
+          "size": 2
+        }
+      },
+      {
+        "gn": "GN116",
+        "title": "ClinGen Severe Combined Immunodeficiency Disease  Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for DCLRE1C Version 2.2",
+        "ver": "2.2",
+        "approved": "2026-06-01T14:52:11.295Z",
+        "rs_id": "116_nuclear_DCLRE1C",
+        "genes": [
+          "DCLRE1C"
+        ],
+        "has_empty_app": false,
+        "l2_path": {
+          "base_set": [
+            "PM3_Very Strong",
+            "PM5_Strong"
+          ],
+          "extra": "PS2_Very Strong",
+          "cls_before": "Pathogenic",
+          "cls_after": "VUS",
+          "repaired_before": "Pathogenic",
+          "repaired_after": "Pathogenic",
+          "drop_severity": 2,
+          "size": 2
+        }
+      },
+      {
+        "gn": "GN119",
+        "title": "ClinGen Severe Combined Immunodeficiency Disease  Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for IL7R Version 2.2",
+        "ver": "2.2",
+        "approved": "2026-05-15T17:13:29.290Z",
+        "rs_id": "119_nuclear_IL7R",
+        "genes": [
+          "IL7R"
+        ],
+        "has_empty_app": false,
+        "l2_path": {
+          "base_set": [
+            "PM1_Strong",
+            "PM3_Very Strong"
+          ],
+          "extra": "PS2_Very Strong",
+          "cls_before": "Pathogenic",
+          "cls_after": "VUS",
+          "repaired_before": "Pathogenic",
+          "repaired_after": "Pathogenic",
+          "drop_severity": 2,
+          "size": 2
+        }
+      },
+      {
+        "gn": "GN120",
+        "title": "ClinGen Leber Congenital Amaurosis/early onset Retinal Dystrophy Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for RPE65 Version 1.0",
+        "ver": "1.0",
+        "approved": "2023-10-24T07:58:03.767Z",
+        "rs_id": "120_nuclear_RPE65",
+        "genes": [
+          "RPE65"
+        ],
+        "has_empty_app": false,
+        "l2_path": {
+          "base_set": [
+            "PM3_Very Strong",
+            "PP1_Strong"
+          ],
+          "extra": "PS2_Very Strong",
+          "cls_before": "Pathogenic",
+          "cls_after": "VUS",
+          "repaired_before": "Pathogenic",
+          "repaired_after": "Pathogenic",
+          "drop_severity": 2,
+          "size": 2
+        }
+      },
+      {
+        "gn": "GN121",
+        "title": "ClinGen Severe Combined Immunodeficiency Disease  Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for JAK3 Version 2.3",
+        "ver": "2.3",
+        "approved": "2026-06-01T14:54:01.299Z",
+        "rs_id": "121_nuclear_JAK3",
+        "genes": [
+          "JAK3"
+        ],
+        "has_empty_app": false,
+        "l2_path": {
+          "base_set": [
+            "PM3_Very Strong",
+            "PM5_Strong"
+          ],
+          "extra": "PS2_Very Strong",
+          "cls_before": "Pathogenic",
+          "cls_after": "VUS",
+          "repaired_before": "Pathogenic",
+          "repaired_after": "Pathogenic",
+          "drop_severity": 2,
+          "size": 2
+        }
+      },
+      {
+        "gn": "GN123",
+        "title": "ClinGen Severe Combined Immunodeficiency Disease  Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for RAG1 Version 2.2",
+        "ver": "2.2",
+        "approved": "2026-05-15T17:17:05.817Z",
+        "rs_id": "123_nuclear_RAG1",
+        "genes": [
+          "RAG1"
+        ],
+        "has_empty_app": false,
+        "l2_path": {
+          "base_set": [
+            "PM3_Very Strong",
+            "PM5_Strong"
+          ],
+          "extra": "PS2_Very Strong",
+          "cls_before": "Pathogenic",
+          "cls_after": "VUS",
+          "repaired_before": "Pathogenic",
+          "repaired_after": "Pathogenic",
+          "drop_severity": 2,
+          "size": 2
+        }
+      },
+      {
+        "gn": "GN124",
+        "title": "ClinGen Severe Combined Immunodeficiency Disease  Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for RAG2 Version 2.2",
+        "ver": "2.2",
+        "approved": "2026-06-01T14:55:18.960Z",
+        "rs_id": "124_nuclear_RAG2",
+        "genes": [
+          "RAG2"
+        ],
+        "has_empty_app": false,
+        "l2_path": {
+          "base_set": [
+            "PM3_Very Strong",
+            "PM5_Strong"
+          ],
+          "extra": "PS2_Very Strong",
+          "cls_before": "Pathogenic",
+          "cls_after": "VUS",
+          "repaired_before": "Pathogenic",
+          "repaired_after": "Pathogenic",
+          "drop_severity": 2,
+          "size": 2
+        }
+      },
+      {
+        "gn": "GN126",
+        "title": "ClinGen X-linked Inherited Retinal Disease Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for RS1 Version 1.0",
+        "ver": "1.0",
+        "approved": "2025-05-16T14:04:43.910Z",
+        "rs_id": "126_nuclear_RS1",
+        "genes": [
+          "RS1"
+        ],
+        "has_empty_app": false,
+        "l2_path": {
+          "base_set": [
+            "PM1_Strong",
+            "PS2_Very Strong"
+          ],
+          "extra": "PS4_Very Strong",
+          "cls_before": "Pathogenic",
+          "cls_after": "VUS",
+          "repaired_before": "Pathogenic",
+          "repaired_after": "Pathogenic",
+          "drop_severity": 2,
+          "size": 2
+        }
+      },
+      {
+        "gn": "GN127",
+        "title": "ClinGen RASopathy Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for RRAS2 Version 1.3",
+        "ver": "1.3",
+        "approved": "2024-12-03T02:28:48.449Z",
+        "rs_id": "127_nuclear_RRAS2",
+        "genes": [
+          "RRAS2"
+        ],
+        "has_empty_app": false,
+        "l2_path": {
+          "base_set": [
+            "PM1",
+            "PM5_Strong"
+          ],
+          "extra": "PM4",
+          "cls_before": "Likely Pathogenic",
+          "cls_after": "VUS",
+          "repaired_before": "Likely Pathogenic",
+          "repaired_after": "Likely Pathogenic",
+          "drop_severity": 1,
+          "size": 2
+        }
+      },
+      {
+        "gn": "GN128",
+        "title": "ClinGen RASopathy Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for PPP1CB Version 1.3",
+        "ver": "1.3",
+        "approved": "2024-12-03T02:31:48.447Z",
+        "rs_id": "128_nuclear_PPP1CB",
+        "genes": [
+          "PPP1CB"
+        ],
+        "has_empty_app": false,
+        "l2_path": {
+          "base_set": [
+            "PM4",
+            "PM5_Strong"
+          ],
+          "extra": "PM6",
+          "cls_before": "Likely Pathogenic",
+          "cls_after": "VUS",
+          "repaired_before": "Likely Pathogenic",
+          "repaired_after": "Likely Pathogenic",
+          "drop_severity": 1,
+          "size": 2
+        }
+      },
+      {
+        "gn": "GN129",
+        "title": "ClinGen Severe Combined Immunodeficiency Disease  Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for IL2RG Version 2.2",
+        "ver": "2.2",
+        "approved": "2026-06-01T14:56:46.754Z",
+        "rs_id": "129_nuclear_IL2RG",
+        "genes": [
+          "IL2RG"
+        ],
+        "has_empty_app": false,
+        "l2_path": {
+          "base_set": [
+            "PM1_Strong",
+            "PS2_Very Strong"
+          ],
+          "extra": "PS4_Very Strong",
+          "cls_before": "Pathogenic",
+          "cls_after": "VUS",
+          "repaired_before": "Pathogenic",
+          "repaired_after": "Pathogenic",
+          "drop_severity": 2,
+          "size": 2
+        }
+      },
+      {
+        "gn": "GN137",
+        "title": "ClinGen InSiGHT Hereditary Colorectal Cancer/Polyposis Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for MSH2 Version 2.0",
+        "ver": "2.0",
+        "approved": "2026-03-05T11:12:41.089Z",
+        "rs_id": "137_nuclear_MSH2",
+        "genes": [
+          "MSH2"
+        ],
+        "has_empty_app": true,
+        "l2_path": {
+          "base_set": [
+            "PS1",
+            "PVS1"
+          ],
+          "extra": "PM3_Very Strong",
+          "cls_before": "Pathogenic",
+          "cls_after": "VUS",
+          "repaired_before": "Pathogenic",
+          "repaired_after": "Pathogenic",
+          "drop_severity": 2,
+          "size": 2
+        }
+      },
+      {
+        "gn": "GN138",
+        "title": "ClinGen InSiGHT Hereditary Colorectal Cancer/Polyposis Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for MSH6 Version 2.0",
+        "ver": "2.0",
+        "approved": "2026-03-05T11:13:27.738Z",
+        "rs_id": "138_nuclear_MSH6",
+        "genes": [
+          "MSH6"
+        ],
+        "has_empty_app": true,
+        "l2_path": {
+          "base_set": [
+            "PS1",
+            "PVS1"
+          ],
+          "extra": "PM3_Very Strong",
+          "cls_before": "Pathogenic",
+          "cls_after": "VUS",
+          "repaired_before": "Pathogenic",
+          "repaired_after": "Pathogenic",
+          "drop_severity": 2,
+          "size": 2
+        }
+      },
+      {
+        "gn": "GN139",
+        "title": "ClinGen InSiGHT Hereditary Colorectal Cancer/Polyposis Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for PMS2 Version 2.0",
+        "ver": "2.0",
+        "approved": "2026-03-05T11:14:08.350Z",
+        "rs_id": "139_nuclear_PMS2",
+        "genes": [
+          "PMS2"
+        ],
+        "has_empty_app": true,
+        "l2_path": {
+          "base_set": [
+            "PS1",
+            "PVS1"
+          ],
+          "extra": "PM3_Very Strong",
+          "cls_before": "Pathogenic",
+          "cls_after": "VUS",
+          "repaired_before": "Pathogenic",
+          "repaired_after": "Pathogenic",
+          "drop_severity": 2,
+          "size": 2
+        }
+      },
+      {
+        "gn": "GN146",
+        "title": "ClinGen Congenital Myopathies Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for NEB Version 1.0",
+        "ver": "1.0",
+        "approved": "2024-08-07T13:31:09.872Z",
+        "rs_id": "146_nuclear_NEB",
+        "genes": [
+          "NEB"
+        ],
+        "has_empty_app": false,
+        "l2_path": {
+          "base_set": [
+            "PM3_Very Strong",
+            "PM4_Strong"
+          ],
+          "extra": "PS2_Very Strong",
+          "cls_before": "Pathogenic",
+          "cls_after": "VUS",
+          "repaired_before": "Pathogenic",
+          "repaired_after": "Pathogenic",
+          "drop_severity": 2,
+          "size": 2
+        }
+      },
+      {
+        "gn": "GN147",
+        "title": "ClinGen Congenital Myopathies Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for ACTA1 Version 2.0",
+        "ver": "2.0",
+        "approved": "2024-08-27T17:15:09.788Z",
+        "rs_id": "147_nuclear_ACTA1",
+        "genes": [
+          "ACTA1"
+        ],
+        "has_empty_app": false,
+        "l2_path": {
+          "base_set": [
+            "PM3_Very Strong",
+            "PM4_Strong"
+          ],
+          "extra": "PS2_Very Strong",
+          "cls_before": "Pathogenic",
+          "cls_after": "VUS",
+          "repaired_before": "Pathogenic",
+          "repaired_after": "Pathogenic",
+          "drop_severity": 2,
+          "size": 2
+        }
+      },
+      {
+        "gn": "GN148",
+        "title": "ClinGen Congenital Myopathies Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for DNM2 Version 1.0",
+        "ver": "1.0",
+        "approved": "2024-08-07T13:40:09.746Z",
+        "rs_id": "148_nuclear_DNM2",
+        "genes": [
+          "DNM2"
+        ],
+        "has_empty_app": false,
+        "l2_path": {
+          "base_set": [
+            "PM4_Strong",
+            "PS2_Very Strong"
+          ],
+          "extra": "PS3_Very Strong",
+          "cls_before": "Pathogenic",
+          "cls_after": "VUS",
+          "repaired_before": "Pathogenic",
+          "repaired_after": "Pathogenic",
+          "drop_severity": 2,
+          "size": 2
+        }
+      },
+      {
+        "gn": "GN150",
+        "title": "ClinGen Congenital Myopathies Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for RYR1 Version 2.0",
+        "ver": "2.0",
+        "approved": "2024-12-12T14:12:10.165Z",
+        "rs_id": "150_nuclear_RYR1",
+        "genes": [
+          "RYR1"
+        ],
+        "has_empty_app": false,
+        "l2_path": {
+          "base_set": [
+            "PM3_Very Strong",
+            "PM4_Strong"
+          ],
+          "extra": "PS2_Very Strong",
+          "cls_before": "Pathogenic",
+          "cls_after": "VUS",
+          "repaired_before": "Pathogenic",
+          "repaired_after": "Pathogenic",
+          "drop_severity": 2,
+          "size": 2
+        }
+      },
+      {
+        "gn": "GN157",
+        "title": "ClinGen Leukodystrophy and Leukoencephalopathy Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for GFAP Version 1.0",
+        "ver": "1.0",
+        "approved": "2026-08-03T16:28:25.486Z",
+        "rs_id": "157_nuclear_GFAP",
+        "genes": [
+          "GFAP"
+        ],
+        "has_empty_app": true,
+        "l2_path": {
+          "base_set": [
+            "PS1",
+            "PVS1"
+          ],
+          "extra": "PM3_Very Strong",
+          "cls_before": "Pathogenic",
+          "cls_after": "VUS",
+          "repaired_before": "Pathogenic",
+          "repaired_after": "Pathogenic",
+          "drop_severity": 2,
+          "size": 2
+        }
+      },
+      {
+        "gn": "GN158",
+        "title": "ClinGen Galactosemia Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for GALT Version 1.1",
+        "ver": "1.1",
+        "approved": "2026-07-23T19:32:10.654Z",
+        "rs_id": "158_nuclear_GALT",
+        "genes": [
+          "GALT"
+        ],
+        "has_empty_app": false,
+        "l2_path": {
+          "base_set": [
+            "PM3_Very Strong",
+            "PP1_Strong"
+          ],
+          "extra": "PVS1",
+          "cls_before": "Pathogenic",
+          "cls_after": "VUS",
+          "repaired_before": "Pathogenic",
+          "repaired_after": "Pathogenic",
+          "drop_severity": 2,
+          "size": 2
+        }
+      },
+      {
+        "gn": "GN167",
+        "title": "ClinGen Leber Congenital Amaurosis/early onset Retinal Dystrophy Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for GUCY2D Version 1.0",
+        "ver": "1.0",
+        "approved": "2025-01-22T14:56:24.699Z",
+        "rs_id": "167_nuclear_GUCY2D",
+        "genes": [
+          "GUCY2D"
+        ],
+        "has_empty_app": false,
+        "l2_path": {
+          "base_set": [
+            "PM3_Very Strong",
+            "PP1_Strong"
+          ],
+          "extra": "PS2_Very Strong",
+          "cls_before": "Pathogenic",
+          "cls_after": "VUS",
+          "repaired_before": "Pathogenic",
+          "repaired_after": "Pathogenic",
+          "drop_severity": 2,
+          "size": 2
+        }
+      },
+      {
+        "gn": "GN169",
+        "title": "ClinGen Congenital Myopathies Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for ACTA1 Version 1.0",
+        "ver": "1.0",
+        "approved": "2024-08-07T13:59:42.506Z",
+        "rs_id": "169_nuclear_ACTA1",
+        "genes": [
+          "ACTA1"
+        ],
+        "has_empty_app": false,
+        "l2_path": {
+          "base_set": [
+            "PM3_Very Strong",
+            "PM4_Strong"
+          ],
+          "extra": "PS2_Very Strong",
+          "cls_before": "Pathogenic",
+          "cls_after": "VUS",
+          "repaired_before": "Pathogenic",
+          "repaired_after": "Pathogenic",
+          "drop_severity": 2,
+          "size": 2
+        }
+      },
+      {
+        "gn": "GN170",
+        "title": "ClinGen Hemoglobinopathy Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for HBB Version 1.0",
+        "ver": "1.0",
+        "approved": "2026-03-20T06:45:07.718Z",
+        "rs_id": "170_nuclear_HBB",
+        "genes": [
+          "HBB"
+        ],
+        "has_empty_app": true,
+        "l2_path": {
+          "base_set": [
+            "PS1",
+            "PVS1"
+          ],
+          "extra": "PS2_Very Strong",
+          "cls_before": "Pathogenic",
+          "cls_after": "VUS",
+          "repaired_before": "Pathogenic",
+          "repaired_after": "Pathogenic",
+          "drop_severity": 2,
+          "size": 2
+        }
+      },
+      {
+        "gn": "GN173",
+        "title": "ClinGen Hemoglobinopathy Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for HBA2 Version 1.0",
+        "ver": "1.0",
+        "approved": "2026-03-20T06:47:18.429Z",
+        "rs_id": "173_nuclear_HBA2",
+        "genes": [
+          "HBA2"
+        ],
+        "has_empty_app": true,
+        "l2_path": {
+          "base_set": [
+            "PS1",
+            "PVS1"
+          ],
+          "extra": "PS2_Very Strong",
+          "cls_before": "Pathogenic",
+          "cls_after": "VUS",
+          "repaired_before": "Pathogenic",
+          "repaired_after": "Pathogenic",
+          "drop_severity": 2,
+          "size": 2
+        }
+      },
+      {
+        "gn": "GN179",
+        "title": "ClinGen Congenital Myopathies Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for RYR1 Version 2.0",
+        "ver": "2.0",
+        "approved": "2024-12-12T14:12:55.370Z",
+        "rs_id": "179_nuclear_RYR1",
+        "genes": [
+          "RYR1"
+        ],
+        "has_empty_app": false,
+        "l2_path": {
+          "base_set": [
+            "PM3_Very Strong",
+            "PM4_Strong"
+          ],
+          "extra": "PS2_Very Strong",
+          "cls_before": "Pathogenic",
+          "cls_after": "VUS",
+          "repaired_before": "Pathogenic",
+          "repaired_after": "Pathogenic",
+          "drop_severity": 2,
+          "size": 2
+        }
+      },
+      {
+        "gn": "GN221",
+        "title": "ClinGen Platelet Disorders Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for ITGA2B Version 1.0",
+        "ver": "1.0",
+        "approved": "2026-12-11T16:39:41.827Z",
+        "rs_id": "221_nuclear_ITGA2B",
+        "genes": [
+          "ITGA2B"
+        ],
+        "has_empty_app": true,
+        "l2_path": {
+          "base_set": [
+            "PS1",
+            "PVS1"
+          ],
+          "extra": "PM3_Very Strong",
+          "cls_before": "Pathogenic",
+          "cls_after": "VUS",
+          "repaired_before": "Pathogenic",
+          "repaired_after": "Pathogenic",
+          "drop_severity": 2,
+          "size": 2
+        }
+      }
+    ],
+    "level2_ben_witnesses": [
+      {
+        "gn": "GN032",
+        "title": "ClinGen Rett and Angelman-like Disorders Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for TCF4 Version 6.0",
+        "ver": "6.0",
+        "approved": "2026-05-01T15:06:03.147Z",
+        "rs_id": "032_nuclear_TCF4",
+        "genes": [
+          "TCF4"
+        ],
+        "has_empty_app": false,
+        "l2_ben": {
+          "base_set": [
+            "BP2",
+            "BP3",
+            "BP4",
+            "BP5_Strong"
+          ],
+          "extra": "BP7",
+          "cls_before": "Benign",
+          "cls_after": "Likely Benign",
+          "repaired_before": "Benign",
+          "repaired_after": "Benign",
+          "drop_severity": 1,
+          "size": 4
+        }
+      },
+      {
+        "gn": "GN033",
+        "title": "ClinGen Rett and Angelman-like Disorders Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for SLC9A6 Version 6.0",
+        "ver": "6.0",
+        "approved": "2026-05-01T15:09:22.884Z",
+        "rs_id": "033_nuclear_SLC9A6",
+        "genes": [
+          "SLC9A6"
+        ],
+        "has_empty_app": false,
+        "l2_ben": {
+          "base_set": [
+            "BP2",
+            "BP3",
+            "BP4",
+            "BP5_Strong"
+          ],
+          "extra": "BP7",
+          "cls_before": "Benign",
+          "cls_after": "Likely Benign",
+          "repaired_before": "Benign",
+          "repaired_after": "Benign",
+          "drop_severity": 1,
+          "size": 4
+        }
+      },
+      {
+        "gn": "GN034",
+        "title": "ClinGen Rett and Angelman-like Disorders Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for CDKL5 Version 6.0",
+        "ver": "6.0",
+        "approved": "2026-05-01T15:12:26.545Z",
+        "rs_id": "034_nuclear_CDKL5",
+        "genes": [
+          "CDKL5"
+        ],
+        "has_empty_app": false,
+        "l2_ben": {
+          "base_set": [
+            "BP2",
+            "BP3",
+            "BP4",
+            "BP5_Strong"
+          ],
+          "extra": "BP7",
+          "cls_before": "Benign",
+          "cls_after": "Likely Benign",
+          "repaired_before": "Benign",
+          "repaired_after": "Benign",
+          "drop_severity": 1,
+          "size": 4
+        }
+      },
+      {
+        "gn": "GN035",
+        "title": "ClinGen Rett and Angelman-like Disorders Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for FOXG1 Version 6.0",
+        "ver": "6.0",
+        "approved": "2026-05-01T15:14:08.034Z",
+        "rs_id": "035_nuclear_FOXG1",
+        "genes": [
+          "FOXG1"
+        ],
+        "has_empty_app": false,
+        "l2_ben": {
+          "base_set": [
+            "BP2",
+            "BP3",
+            "BP4",
+            "BP5_Strong"
+          ],
+          "extra": "BP7",
+          "cls_before": "Benign",
+          "cls_after": "Likely Benign",
+          "repaired_before": "Benign",
+          "repaired_after": "Benign",
+          "drop_severity": 1,
+          "size": 4
+        }
+      },
+      {
+        "gn": "GN036",
+        "title": "ClinGen Rett and Angelman-like Disorders Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for MECP2 Version 7.0",
+        "ver": "7.0",
+        "approved": "2026-12-02T18:32:12.021Z",
+        "rs_id": "036_nuclear_MECP2",
+        "genes": [
+          "MECP2"
+        ],
+        "has_empty_app": false,
+        "l2_ben": {
+          "base_set": [
+            "BP2",
+            "BP3",
+            "BP4",
+            "BP5_Strong"
+          ],
+          "extra": "BP7",
+          "cls_before": "Benign",
+          "cls_after": "Likely Benign",
+          "repaired_before": "Benign",
+          "repaired_after": "Benign",
+          "drop_severity": 1,
+          "size": 4
+        }
+      },
+      {
+        "gn": "GN037",
+        "title": "ClinGen Rett and Angelman-like Disorders Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for UBE3A Version 7.0",
+        "ver": "7.0",
+        "approved": "2026-05-01T15:17:43.438Z",
+        "rs_id": "037_nuclear_UBE3A",
+        "genes": [
+          "UBE3A"
+        ],
+        "has_empty_app": false,
+        "l2_ben": {
+          "base_set": [
+            "BP2",
+            "BP3",
+            "BP4",
+            "BP5_Strong"
+          ],
+          "extra": "BP7",
+          "cls_before": "Benign",
+          "cls_after": "Likely Benign",
+          "repaired_before": "Benign",
+          "repaired_after": "Benign",
+          "drop_severity": 1,
+          "size": 4
+        }
+      },
+      {
+        "gn": "GN157",
+        "title": "ClinGen Leukodystrophy and Leukoencephalopathy Expert Panel Specifications to the ACMG/AMP Variant Interpretation Guidelines for GFAP Version 1.0",
+        "ver": "1.0",
+        "approved": "2026-08-03T16:28:25.486Z",
+        "rs_id": "157_nuclear_GFAP",
+        "genes": [
+          "GFAP"
+        ],
+        "has_empty_app": true,
+        "l2_ben": {
+          "base_set": [
+            "BP2",
+            "BS2"
+          ],
+          "extra": "BP5",
+          "cls_before": "Likely Benign",
+          "cls_after": "VUS",
+          "repaired_before": "Likely Benign",
+          "repaired_after": "Likely Benign",
+          "drop_severity": 1,
+          "size": 2
+        }
+      }
+    ]
+  },
+  "erepo": {
+    "n_active_curations": 14305,
+    "n_unparsed_tokens": 0,
+    "n_curations_in_main_cspec": 8306,
+    "n_curations_in_75_defective": 7484,
+    "n_curations_path_only_in_75": 5548,
+    "n_defective_rs_with_live_hit": 9,
+    "defective_rs_with_live_hit": [
+      "GN003",
+      "GN006",
+      "GN010",
+      "GN020",
+      "GN026",
+      "GN035",
+      "GN036",
+      "GN094",
+      "GN157"
+    ],
+    "live_chronology_counts": {
+      "historical_pre_update": 22,
+      "post_approval": 4,
+      "same_day_approval": 1,
+      "approved_prior_published_post": 1
+    },
+    "repaired_ge_matches_assertion": 15,
+    "richards_vs_tavtigian_discordant_neg1_lb": 1422,
+    "richards_vs_tavtigian_pct_neg1_lb": 9.941,
+    "richards_vs_tavtigian_discordant_neg1_vus": 1560,
+    "richards_vs_tavtigian_pct_neg1_vus": 10.905,
+    "benign_mod_or_vs_count": 0,
+    "live_nonmono_hits": [
+      {
+        "cvid": "581",
+        "gene": "PAH",
+        "ep": "Phenylketonuria VCEP",
+        "assertion": "Pathogenic",
+        "approved_date": "2019-04-09",
+        "published_date": "2019-04-09",
+        "cspec_gn": "GN006",
+        "cspec_ver": "2.1",
+        "cspec_approved": "2026-11-03T15:08:38.183Z",
+        "chronology": "historical_pre_update",
+        "has_empty_app": false,
+        "met_codes": [
+          "PM3_Very Strong",
+          "PP4_Moderate",
+          "PVS1"
+        ],
+        "dropped_code": "PM3_Very Strong",
+        "literal_cspec_full": "VUS",
+        "literal_cspec_minus_one": "Likely Pathogenic",
+        "repaired_ge_full": "Likely Pathogenic",
+        "repaired_matches_assertion": false,
+        "admissible": true
+      },
+      {
+        "cvid": "280063",
+        "gene": "GAA",
+        "ep": "Lysosomal Diseases VCEP",
+        "assertion": "Pathogenic",
+        "approved_date": "2020-05-05",
+        "published_date": "2020-05-28",
+        "cspec_gn": "GN010",
+        "cspec_ver": "2.1",
+        "cspec_approved": "2026-12-17T15:19:20.106Z",
+        "chronology": "historical_pre_update",
+        "has_empty_app": true,
+        "met_codes": [
+          "PM2",
+          "PM3_Very Strong",
+          "PP4",
+          "PVS1"
+        ],
+        "dropped_code": "PM3_Very Strong",
+        "literal_cspec_full": "VUS",
+        "literal_cspec_minus_one": "Pathogenic",
+        "repaired_ge_full": "Pathogenic",
+        "repaired_matches_assertion": true,
+        "admissible": true
+      },
+      {
+        "cvid": "4033",
+        "gene": "GAA",
+        "ep": "Lysosomal Diseases VCEP",
+        "assertion": "Pathogenic",
+        "approved_date": "2020-11-02",
+        "published_date": "2020-11-12",
+        "cspec_gn": "GN010",
+        "cspec_ver": "2.1",
+        "cspec_approved": "2026-12-17T15:19:20.106Z",
+        "chronology": "historical_pre_update",
+        "has_empty_app": true,
+        "met_codes": [
+          "PM2",
+          "PM3_Very Strong",
+          "PP4",
+          "PVS1"
+        ],
+        "dropped_code": "PM3_Very Strong",
+        "literal_cspec_full": "VUS",
+        "literal_cspec_minus_one": "Pathogenic",
+        "repaired_ge_full": "Pathogenic",
+        "repaired_matches_assertion": true,
+        "admissible": true
+      },
+      {
+        "cvid": "143406",
+        "gene": "MECP2",
+        "ep": "Rett and Angelman-like Disorders VCEP",
+        "assertion": "Pathogenic",
+        "approved_date": "2021-03-24",
+        "published_date": "2021-05-10",
+        "cspec_gn": "GN036",
+        "cspec_ver": "7.0",
+        "cspec_approved": "2026-12-02T18:32:12.021Z",
+        "chronology": "historical_pre_update",
+        "has_empty_app": false,
+        "met_codes": [
+          "PM2_Supporting",
+          "PS2_Very Strong",
+          "PS4",
+          "PVS1"
+        ],
+        "dropped_code": "PS2_Very Strong",
+        "literal_cspec_full": "VUS",
+        "literal_cspec_minus_one": "Pathogenic",
+        "repaired_ge_full": "Pathogenic",
+        "repaired_matches_assertion": true,
+        "admissible": true
+      },
+      {
+        "cvid": "11819",
+        "gene": "MECP2",
+        "ep": "Rett and Angelman-like Disorders VCEP",
+        "assertion": "Pathogenic",
+        "approved_date": "2021-03-26",
+        "published_date": "2021-05-17",
+        "cspec_gn": "GN036",
+        "cspec_ver": "7.0",
+        "cspec_approved": "2026-12-02T18:32:12.021Z",
+        "chronology": "historical_pre_update",
+        "has_empty_app": false,
+        "met_codes": [
+          "PM2_Supporting",
+          "PS2_Very Strong",
+          "PS3_Supporting",
+          "PS4",
+          "PVS1"
+        ],
+        "dropped_code": "PS2_Very Strong",
+        "literal_cspec_full": "Likely Pathogenic",
+        "literal_cspec_minus_one": "Pathogenic",
+        "repaired_ge_full": "Pathogenic",
+        "repaired_matches_assertion": true,
+        "admissible": true
+      },
+      {
+        "cvid": "95268",
+        "gene": "FOXG1",
+        "ep": "Rett and Angelman-like Disorders VCEP",
+        "assertion": "Pathogenic",
+        "approved_date": "2021-03-26",
+        "published_date": "2021-05-17",
+        "cspec_gn": "GN035",
+        "cspec_ver": "6.0",
+        "cspec_approved": "2026-05-01T15:14:08.034Z",
+        "chronology": "historical_pre_update",
+        "has_empty_app": false,
+        "met_codes": [
+          "PM2_Supporting",
+          "PS2_Very Strong",
+          "PS4",
+          "PVS1"
+        ],
+        "dropped_code": "PS2_Very Strong",
+        "literal_cspec_full": "VUS",
+        "literal_cspec_minus_one": "Pathogenic",
+        "repaired_ge_full": "Pathogenic",
+        "repaired_matches_assertion": true,
+        "admissible": true
+      },
+      {
+        "cvid": "3033",
+        "gene": "ATM",
+        "ep": "Hereditary Breast, Ovarian and Pancreatic Cancer VCEP",
+        "assertion": "Pathogenic",
+        "approved_date": "2022-03-09",
+        "published_date": "2025-09-15",
+        "cspec_gn": "GN020",
+        "cspec_ver": "1.6",
+        "cspec_approved": "2026-09-18T16:00:09.268Z",
+        "chronology": "historical_pre_update",
+        "has_empty_app": true,
+        "met_codes": [
+          "PM2_Supporting",
+          "PM3_Very Strong",
+          "PM5_Supporting",
+          "PVS1"
+        ],
+        "dropped_code": "PM3_Very Strong",
+        "literal_cspec_full": "VUS",
+        "literal_cspec_minus_one": "Pathogenic",
+        "repaired_ge_full": "Pathogenic",
+        "repaired_matches_assertion": true,
+        "admissible": true
+      },
+      {
+        "cvid": "187275",
+        "gene": "ATM",
+        "ep": "Hereditary Breast, Ovarian and Pancreatic Cancer VCEP",
+        "assertion": "Pathogenic",
+        "approved_date": "2022-03-16",
+        "published_date": "2025-09-15",
+        "cspec_gn": "GN020",
+        "cspec_ver": "1.6",
+        "cspec_approved": "2026-09-18T16:00:09.268Z",
+        "chronology": "historical_pre_update",
+        "has_empty_app": true,
+        "met_codes": [
+          "PM2_Supporting",
+          "PM3_Very Strong",
+          "PVS1"
+        ],
+        "dropped_code": "PM3_Very Strong",
+        "literal_cspec_full": "VUS",
+        "literal_cspec_minus_one": "Likely Pathogenic",
+        "repaired_ge_full": "Likely Pathogenic",
+        "repaired_matches_assertion": false,
+        "admissible": true
+      },
+      {
+        "cvid": "3029",
+        "gene": "ATM",
+        "ep": "Hereditary Breast, Ovarian and Pancreatic Cancer VCEP",
+        "assertion": "Pathogenic",
+        "approved_date": "2022-03-18",
+        "published_date": "2025-09-15",
+        "cspec_gn": "GN020",
+        "cspec_ver": "1.6",
+        "cspec_approved": "2026-09-18T16:00:09.268Z",
+        "chronology": "historical_pre_update",
+        "has_empty_app": true,
+        "met_codes": [
+          "PM3_Very Strong",
+          "PS3_Supporting",
+          "PVS1"
+        ],
+        "dropped_code": "PM3_Very Strong",
+        "literal_cspec_full": "VUS",
+        "literal_cspec_minus_one": "Likely Pathogenic",
+        "repaired_ge_full": "Likely Pathogenic",
+        "repaired_matches_assertion": false,
+        "admissible": true
+      },
+      {
+        "cvid": "2446459",
+        "gene": "GAMT",
+        "ep": "Cerebral Creatine Deficiency Syndromes VCEP",
+        "assertion": "Pathogenic",
+        "approved_date": "2025-12-10",
+        "published_date": "2025-12-10",
+        "cspec_gn": "GN026",
+        "cspec_ver": "2.0",
+        "cspec_approved": "2024-05-23T13:46:41.768Z",
+        "chronology": "post_approval",
+        "has_empty_app": false,
+        "met_codes": [
+          "PM2_Supporting",
+          "PM3_Supporting",
+          "PM5",
+          "PP3_Strong",
+          "PP4_Strong"
+        ],
+        "dropped_code": "PP3_Strong",
+        "literal_cspec_full": "VUS",
+        "literal_cspec_minus_one": "Likely Pathogenic",
+        "repaired_ge_full": "Likely Pathogenic",
+        "repaired_matches_assertion": false,
+        "admissible": true
+      },
+      {
+        "cvid": "1312506",
+        "gene": "GAMT",
+        "ep": "Cerebral Creatine Deficiency Syndromes VCEP",
+        "assertion": "Pathogenic",
+        "approved_date": "2025-12-10",
+        "published_date": "2025-12-10",
+        "cspec_gn": "GN026",
+        "cspec_ver": "2.0",
+        "cspec_approved": "2024-05-23T13:46:41.768Z",
+        "chronology": "post_approval",
+        "has_empty_app": false,
+        "met_codes": [
+          "PM2_Supporting",
+          "PM3_Supporting",
+          "PP3_Strong",
+          "PP4_Strong",
+          "PS3_Supporting"
+        ],
+        "dropped_code": "PP3_Strong",
+        "literal_cspec_full": "VUS",
+        "literal_cspec_minus_one": "Likely Pathogenic",
+        "repaired_ge_full": "Likely Pathogenic",
+        "repaired_matches_assertion": false,
+        "admissible": true
+      },
+      {
+        "cvid": "569567",
+        "gene": "ATM",
+        "ep": "Hereditary Breast, Ovarian and Pancreatic Cancer VCEP",
+        "assertion": "Pathogenic",
+        "approved_date": "2023-09-05",
+        "published_date": "2025-09-15",
+        "cspec_gn": "GN020",
+        "cspec_ver": "1.6",
+        "cspec_approved": "2026-09-18T16:00:09.268Z",
+        "chronology": "historical_pre_update",
+        "has_empty_app": true,
+        "met_codes": [
+          "PM2_Supporting",
+          "PM3_Very Strong",
+          "PM5_Supporting",
+          "PVS1"
+        ],
+        "dropped_code": "PM3_Very Strong",
+        "literal_cspec_full": "VUS",
+        "literal_cspec_minus_one": "Pathogenic",
+        "repaired_ge_full": "Pathogenic",
+        "repaired_matches_assertion": true,
+        "admissible": true
+      },
+      {
+        "cvid": "220121",
+        "gene": "ATM",
+        "ep": "Hereditary Breast, Ovarian and Pancreatic Cancer VCEP",
+        "assertion": "Pathogenic",
+        "approved_date": "2023-09-05",
+        "published_date": "2025-09-15",
+        "cspec_gn": "GN020",
+        "cspec_ver": "1.6",
+        "cspec_approved": "2026-09-18T16:00:09.268Z",
+        "chronology": "historical_pre_update",
+        "has_empty_app": true,
+        "met_codes": [
+          "PM3_Very Strong",
+          "PM5_Supporting",
+          "PVS1"
+        ],
+        "dropped_code": "PM3_Very Strong",
+        "literal_cspec_full": "VUS",
+        "literal_cspec_minus_one": "Likely Pathogenic",
+        "repaired_ge_full": "Likely Pathogenic",
+        "repaired_matches_assertion": false,
+        "admissible": true
+      },
+      {
+        "cvid": "216021",
+        "gene": "ATM",
+        "ep": "Hereditary Breast, Ovarian and Pancreatic Cancer VCEP",
+        "assertion": "Pathogenic",
+        "approved_date": "2024-01-24",
+        "published_date": "2025-09-15",
+        "cspec_gn": "GN020",
+        "cspec_ver": "1.6",
+        "cspec_approved": "2026-09-18T16:00:09.268Z",
+        "chronology": "historical_pre_update",
+        "has_empty_app": true,
+        "met_codes": [
+          "PM3_Very Strong",
+          "PM5_Supporting",
+          "PVS1"
+        ],
+        "dropped_code": "PM3_Very Strong",
+        "literal_cspec_full": "VUS",
+        "literal_cspec_minus_one": "Likely Pathogenic",
+        "repaired_ge_full": "Likely Pathogenic",
+        "repaired_matches_assertion": false,
+        "admissible": true
+      },
+      {
+        "cvid": "2078744",
+        "gene": "LZTR1",
+        "ep": "RASopathy VCEP",
+        "assertion": "Likely Pathogenic",
+        "approved_date": "2024-12-03",
+        "published_date": "2025-03-26",
+        "cspec_gn": "GN094",
+        "cspec_ver": "1.3",
+        "cspec_approved": "2024-12-03T02:21:56.105Z",
+        "chronology": "same_day_approval",
+        "has_empty_app": false,
+        "met_codes": [
+          "PM2_Supporting",
+          "PM3",
+          "PS1",
+          "PVS1_Moderate"
+        ],
+        "dropped_code": "PM3",
+        "literal_cspec_full": "VUS",
+        "literal_cspec_minus_one": "Likely Pathogenic",
+        "repaired_ge_full": "Likely Pathogenic",
+        "repaired_matches_assertion": true,
+        "admissible": true
+      },
+      {
+        "cvid": "189177",
+        "gene": "ATM",
+        "ep": "Hereditary Breast, Ovarian and Pancreatic Cancer VCEP",
+        "assertion": "Pathogenic",
+        "approved_date": "2024-11-26",
+        "published_date": "2025-01-13",
+        "cspec_gn": "GN020",
+        "cspec_ver": "1.6",
+        "cspec_approved": "2026-09-18T16:00:09.268Z",
+        "chronology": "historical_pre_update",
+        "has_empty_app": true,
+        "met_codes": [
+          "PM2",
+          "PM3_Very Strong",
+          "PM5_Supporting",
+          "PVS1"
+        ],
+        "dropped_code": "PM3_Very Strong",
+        "literal_cspec_full": "VUS",
+        "literal_cspec_minus_one": "Pathogenic",
+        "repaired_ge_full": "Pathogenic",
+        "repaired_matches_assertion": true,
+        "admissible": true
+      },
+      {
+        "cvid": "186242",
+        "gene": "ATM",
+        "ep": "Hereditary Breast, Ovarian and Pancreatic Cancer VCEP",
+        "assertion": "Pathogenic",
+        "approved_date": "2024-11-26",
+        "published_date": "2025-01-13",
+        "cspec_gn": "GN020",
+        "cspec_ver": "1.6",
+        "cspec_approved": "2026-09-18T16:00:09.268Z",
+        "chronology": "historical_pre_update",
+        "has_empty_app": true,
+        "met_codes": [
+          "PM3_Very Strong",
+          "PM5_Supporting",
+          "PVS1"
+        ],
+        "dropped_code": "PM3_Very Strong",
+        "literal_cspec_full": "VUS",
+        "literal_cspec_minus_one": "Likely Pathogenic",
+        "repaired_ge_full": "Likely Pathogenic",
+        "repaired_matches_assertion": false,
+        "admissible": true
+      },
+      {
+        "cvid": "216024",
+        "gene": "ATM",
+        "ep": "Hereditary Breast, Ovarian and Pancreatic Cancer VCEP",
+        "assertion": "Pathogenic",
+        "approved_date": "2024-11-26",
+        "published_date": "2025-01-13",
+        "cspec_gn": "GN020",
+        "cspec_ver": "1.6",
+        "cspec_approved": "2026-09-18T16:00:09.268Z",
+        "chronology": "historical_pre_update",
+        "has_empty_app": true,
+        "met_codes": [
+          "PM2_Supporting",
+          "PM3_Very Strong",
+          "PM5_Supporting",
+          "PVS1"
+        ],
+        "dropped_code": "PM3_Very Strong",
+        "literal_cspec_full": "VUS",
+        "literal_cspec_minus_one": "Pathogenic",
+        "repaired_ge_full": "Pathogenic",
+        "repaired_matches_assertion": true,
+        "admissible": true
+      },
+      {
+        "cvid": "127374",
+        "gene": "ATM",
+        "ep": "Hereditary Breast, Ovarian and Pancreatic Cancer VCEP",
+        "assertion": "Pathogenic",
+        "approved_date": "2024-11-26",
+        "published_date": "2025-01-13",
+        "cspec_gn": "GN020",
+        "cspec_ver": "1.6",
+        "cspec_approved": "2026-09-18T16:00:09.268Z",
+        "chronology": "historical_pre_update",
+        "has_empty_app": true,
+        "met_codes": [
+          "PM3_Very Strong",
+          "PM5_Supporting",
+          "PVS1"
+        ],
+        "dropped_code": "PM3_Very Strong",
+        "literal_cspec_full": "VUS",
+        "literal_cspec_minus_one": "Likely Pathogenic",
+        "repaired_ge_full": "Likely Pathogenic",
+        "repaired_matches_assertion": false,
+        "admissible": true
+      },
+      {
+        "cvid": "127340",
+        "gene": "ATM",
+        "ep": "Hereditary Breast, Ovarian and Pancreatic Cancer VCEP",
+        "assertion": "Pathogenic",
+        "approved_date": "2025-06-11",
+        "published_date": "2025-07-10",
+        "cspec_gn": "GN020",
+        "cspec_ver": "1.6",
+        "cspec_approved": "2026-09-18T16:00:09.268Z",
+        "chronology": "historical_pre_update",
+        "has_empty_app": true,
+        "met_codes": [
+          "PM3_Very Strong",
+          "PM5_Supporting",
+          "PVS1"
+        ],
+        "dropped_code": "PM3_Very Strong",
+        "literal_cspec_full": "VUS",
+        "literal_cspec_minus_one": "Likely Pathogenic",
+        "repaired_ge_full": "Likely Pathogenic",
+        "repaired_matches_assertion": false,
+        "admissible": true
+      },
+      {
+        "cvid": "657307",
+        "gene": "GAA",
+        "ep": "Lysosomal Diseases VCEP",
+        "assertion": "Pathogenic",
+        "approved_date": "2025-08-08",
+        "published_date": "2025-09-16",
+        "cspec_gn": "GN010",
+        "cspec_ver": "2.1",
+        "cspec_approved": "2026-12-17T15:19:20.106Z",
+        "chronology": "historical_pre_update",
+        "has_empty_app": true,
+        "met_codes": [
+          "PM3_Very Strong",
+          "PP4_Moderate",
+          "PVS1"
+        ],
+        "dropped_code": "PM3_Very Strong",
+        "literal_cspec_full": "VUS",
+        "literal_cspec_minus_one": "Likely Pathogenic",
+        "repaired_ge_full": "Likely Pathogenic",
+        "repaired_matches_assertion": false,
+        "admissible": true
+      },
+      {
+        "cvid": "140907",
+        "gene": "ATM",
+        "ep": "Hereditary Breast, Ovarian and Pancreatic Cancer VCEP",
+        "assertion": "Pathogenic",
+        "approved_date": "2025-09-21",
+        "published_date": "2025-10-20",
+        "cspec_gn": "GN020",
+        "cspec_ver": "1.6",
+        "cspec_approved": "2026-09-18T16:00:09.268Z",
+        "chronology": "historical_pre_update",
+        "has_empty_app": true,
+        "met_codes": [
+          "PM2_Supporting",
+          "PM3_Very Strong",
+          "PM5_Supporting",
+          "PVS1"
+        ],
+        "dropped_code": "PM3_Very Strong",
+        "literal_cspec_full": "VUS",
+        "literal_cspec_minus_one": "Pathogenic",
+        "repaired_ge_full": "Pathogenic",
+        "repaired_matches_assertion": true,
+        "admissible": true
+      },
+      {
+        "cvid": "220763",
+        "gene": "ATM",
+        "ep": "Hereditary Breast, Ovarian and Pancreatic Cancer VCEP",
+        "assertion": "Pathogenic",
+        "approved_date": "2025-09-21",
+        "published_date": "2025-10-20",
+        "cspec_gn": "GN020",
+        "cspec_ver": "1.6",
+        "cspec_approved": "2026-09-18T16:00:09.268Z",
+        "chronology": "historical_pre_update",
+        "has_empty_app": true,
+        "met_codes": [
+          "PM3_Very Strong",
+          "PM5_Supporting",
+          "PVS1"
+        ],
+        "dropped_code": "PM3_Very Strong",
+        "literal_cspec_full": "VUS",
+        "literal_cspec_minus_one": "Likely Pathogenic",
+        "repaired_ge_full": "Likely Pathogenic",
+        "repaired_matches_assertion": false,
+        "admissible": true
+      },
+      {
+        "cvid": "233573",
+        "gene": "ATM",
+        "ep": "Hereditary Breast, Ovarian and Pancreatic Cancer VCEP",
+        "assertion": "Pathogenic",
+        "approved_date": "2025-11-11",
+        "published_date": "2026-04-10",
+        "cspec_gn": "GN020",
+        "cspec_ver": "1.6",
+        "cspec_approved": "2026-09-18T16:00:09.268Z",
+        "chronology": "historical_pre_update",
+        "has_empty_app": true,
+        "met_codes": [
+          "PM3_Very Strong",
+          "PM5_Supporting",
+          "PVS1"
+        ],
+        "dropped_code": "PM3_Very Strong",
+        "literal_cspec_full": "VUS",
+        "literal_cspec_minus_one": "Likely Pathogenic",
+        "repaired_ge_full": "Likely Pathogenic",
+        "repaired_matches_assertion": false,
+        "admissible": true
+      },
+      {
+        "cvid": "407464",
+        "gene": "ATM",
+        "ep": "Hereditary Breast, Ovarian and Pancreatic Cancer VCEP",
+        "assertion": "Pathogenic",
+        "approved_date": "2025-06-19",
+        "published_date": "2026-04-10",
+        "cspec_gn": "GN020",
+        "cspec_ver": "1.6",
+        "cspec_approved": "2026-09-18T16:00:09.268Z",
+        "chronology": "historical_pre_update",
+        "has_empty_app": true,
+        "met_codes": [
+          "PM2_Supporting",
+          "PM3_Very Strong",
+          "PM5_Supporting",
+          "PVS1"
+        ],
+        "dropped_code": "PM3_Very Strong",
+        "literal_cspec_full": "VUS",
+        "literal_cspec_minus_one": "Pathogenic",
+        "repaired_ge_full": "Pathogenic",
+        "repaired_matches_assertion": true,
+        "admissible": true
+      },
+      {
+        "cvid": "7833",
+        "gene": "PTEN",
+        "ep": "PTEN VCEP",
+        "assertion": "Pathogenic",
+        "approved_date": "2025-12-15",
+        "published_date": "2026-06-26",
+        "cspec_gn": "GN003",
+        "cspec_ver": "3.2",
+        "cspec_approved": "2026-04-06T16:10:17.933Z",
+        "chronology": "approved_prior_published_post",
+        "has_empty_app": false,
+        "met_codes": [
+          "PM2_Supporting",
+          "PP1",
+          "PS2_Very Strong",
+          "PS4",
+          "PVS1"
+        ],
+        "dropped_code": "PS2_Very Strong",
+        "literal_cspec_full": "Likely Pathogenic",
+        "literal_cspec_minus_one": "Pathogenic",
+        "repaired_ge_full": "Pathogenic",
+        "repaired_matches_assertion": true,
+        "admissible": true
+      },
+      {
+        "cvid": "2132009",
+        "gene": "GFAP",
+        "ep": "Leukodystrophy and Leukoencephalopathy VCEP",
+        "assertion": "Likely Pathogenic",
+        "approved_date": "2026-08-17",
+        "published_date": "2026-08-17",
+        "cspec_gn": "GN157",
+        "cspec_ver": "1.0",
+        "cspec_approved": "2026-08-03T16:28:25.486Z",
+        "chronology": "post_approval",
+        "has_empty_app": true,
+        "met_codes": [
+          "PM1",
+          "PM2_Supporting",
+          "PS3_Moderate",
+          "PS4"
+        ],
+        "dropped_code": "PM1",
+        "literal_cspec_full": "VUS",
+        "literal_cspec_minus_one": "Likely Pathogenic",
+        "repaired_ge_full": "Likely Pathogenic",
+        "repaired_matches_assertion": true,
+        "admissible": true
+      },
+      {
+        "cvid": "16171",
+        "gene": "GFAP",
+        "ep": "Leukodystrophy and Leukoencephalopathy VCEP",
+        "assertion": "Pathogenic",
+        "approved_date": "2026-08-18",
+        "published_date": "2026-08-18",
+        "cspec_gn": "GN157",
+        "cspec_ver": "1.0",
+        "cspec_approved": "2026-08-03T16:28:25.486Z",
+        "chronology": "post_approval",
+        "has_empty_app": true,
+        "met_codes": [
+          "PM1",
+          "PS2_Very Strong",
+          "PS3_Very Strong",
+          "PS4"
+        ],
+        "dropped_code": "PS2_Very Strong",
+        "literal_cspec_full": "Likely Pathogenic",
+        "literal_cspec_minus_one": "Pathogenic",
+        "repaired_ge_full": "Pathogenic",
+        "repaired_matches_assertion": true,
+        "admissible": true
+      }
+    ],
+    "pejaver_pp3_pm1_combos": {
+      "P+M": 437,
+      "P+S": 83,
+      "P+P": 316,
+      "M+M": 159,
+      "M+P": 72,
+      "S+P": 1,
+      "S+M": 2
+    },
+    "pejaver_total": 1070,
+    "pejaver_cap_active_gt4": 86,
+    "pejaver_cap_eq4": 159,
+    "pejaver_cap_lt4": 825,
+    "pejaver_cap_inactive_le4": 984
+  },
+  "holdout_proxy_kappa": [
+    {
+      "truth": "t_func",
+      "pair": "PP3xPM1",
+      "n1": 1855,
+      "n0": 311,
+      "count_A_d1": 1275,
+      "count_B_d1": 375,
+      "count_AB_d1": 272,
+      "count_A_d0": 69,
+      "count_B_d0": 21,
+      "count_AB_d0": 15,
+      "pA_d1": 0.6873315363881402,
+      "pB_d1": 0.20215633423180593,
+      "pAB_d1": 0.14663072776280323,
+      "pA_d0": 0.22186495176848875,
+      "pB_d0": 0.06752411575562701,
+      "pAB_d0": 0.04823151125401929,
+      "kappa_1": 1.055288888888889,
+      "kappa_0": 3.2194616977225667,
+      "ratio_k1_over_k0": 0.32778426580921766,
+      "ratio_ci95": [
+        0.2437561632362176,
+        0.4544149714983762
+      ],
+      "delta_tavtigian_pts": 1.5232671097757104,
+      "delta_pts_ci95": [
+        1.0771641717234384,
+        1.9277610372505591
+      ],
+      "boot_valid": 5000
+    },
+    {
+      "truth": "t_func",
+      "pair": "PP3xPM2",
+      "n1": 1855,
+      "n0": 311,
+      "count_A_d1": 1275,
+      "count_B_d1": 1599,
+      "count_AB_d1": 1106,
+      "count_A_d0": 69,
+      "count_B_d0": 135,
+      "count_AB_d0": 42,
+      "pA_d1": 0.6873315363881402,
+      "pB_d1": 0.8619946091644205,
+      "pAB_d1": 0.5962264150943396,
+      "pA_d0": 0.22186495176848875,
+      "pB_d0": 0.4340836012861736,
+      "pAB_d0": 0.13504823151125403,
+      "kappa_1": 1.0063299366025333,
+      "kappa_0": 1.4022544283413851,
+      "ratio_k1_over_k0": 0.7176514591527022,
+      "ratio_ci95": [
+        0.6100300856480166,
+        0.8635570079188314
+      ],
+      "delta_tavtigian_pts": 0.4530898553878552,
+      "delta_pts_ci95": [
+        0.20033736846578085,
+        0.6749780023349979
+      ],
+      "boot_valid": 5000
+    },
+    {
+      "truth": "t_func",
+      "pair": "PP3xPP2",
+      "n1": 1855,
+      "n0": 311,
+      "count_A_d1": 1275,
+      "count_B_d1": 198,
+      "count_AB_d1": 154,
+      "count_A_d0": 69,
+      "count_B_d0": 29,
+      "count_AB_d0": 10,
+      "pA_d1": 0.6873315363881402,
+      "pB_d1": 0.10673854447439353,
+      "pAB_d1": 0.0830188679245283,
+      "pA_d0": 0.22186495176848875,
+      "pB_d0": 0.0932475884244373,
+      "pAB_d0": 0.03215434083601286,
+      "kappa_1": 1.1315904139433552,
+      "kappa_0": 1.554222888555722,
+      "ratio_k1_over_k0": 0.7280747325725575,
+      "ratio_ci95": [
+        0.48041175089976657,
+        1.4093911742728447
+      ],
+      "delta_tavtigian_pts": 0.433397340737565,
+      "delta_pts_ci95": [
+        -0.46864013060515414,
+        1.0011882544044601
+      ],
+      "boot_valid": 5000
+    },
+    {
+      "truth": "t_func",
+      "pair": "PM1xPM2",
+      "n1": 1855,
+      "n0": 311,
+      "count_A_d1": 375,
+      "count_B_d1": 1599,
+      "count_AB_d1": 302,
+      "count_A_d0": 21,
+      "count_B_d0": 135,
+      "count_AB_d0": 12,
+      "pA_d1": 0.20215633423180593,
+      "pB_d1": 0.8619946091644205,
+      "pAB_d1": 0.1628032345013477,
+      "pA_d0": 0.06752411575562701,
+      "pB_d0": 0.4340836012861736,
+      "pAB_d0": 0.03858520900321544,
+      "kappa_1": 0.9342672503648113,
+      "kappa_0": 1.3164021164021165,
+      "ratio_k1_over_k0": 0.7097126620536548,
+      "ratio_ci95": [
+        0.5112313927065268,
+        1.1325291244409155
+      ],
+      "delta_tavtigian_pts": 0.4682813315217186,
+      "delta_pts_ci95": [
+        -0.16996202112503797,
+        0.91627262781182
+      ],
+      "boot_valid": 5000
+    },
+    {
+      "truth": "t_hold",
+      "pair": "PP3xPM1",
+      "n1": 3907,
+      "n0": 1847,
+      "count_A_d1": 1552,
+      "count_B_d1": 455,
+      "count_AB_d1": 339,
+      "count_A_d0": 78,
+      "count_B_d0": 24,
+      "count_AB_d0": 13,
+      "pA_d1": 0.397235730739698,
+      "pB_d1": 0.11645764013309444,
+      "pAB_d1": 0.08676734067059125,
+      "pA_d0": 0.04223064428803465,
+      "pB_d0": 0.012994044396318355,
+      "pAB_d0": 0.007038440714672442,
+      "kappa_1": 1.8755990143876744,
+      "kappa_0": 12.82638888888889,
+      "ratio_k1_over_k0": 0.14622970117586634,
+      "ratio_ci95": [
+        0.10259304172115633,
+        0.22894612420202934
+      ],
+      "delta_tavtigian_pts": 2.6256040103979124,
+      "delta_pts_ci95": [
+        2.01336351717702,
+        3.109608947049954
+      ],
+      "boot_valid": 5000
+    },
+    {
+      "truth": "t_hold",
+      "pair": "PP3xPM2",
+      "n1": 3907,
+      "n0": 1847,
+      "count_A_d1": 1552,
+      "count_B_d1": 3497,
+      "count_AB_d1": 1349,
+      "count_A_d0": 78,
+      "count_B_d0": 82,
+      "count_AB_d0": 10,
+      "pA_d1": 0.397235730739698,
+      "pB_d1": 0.8950601484514973,
+      "pAB_d1": 0.3452777066803174,
+      "pA_d0": 0.04223064428803465,
+      "pB_d0": 0.04439631835408771,
+      "pAB_d0": 0.005414185165132647,
+      "kappa_1": 0.9711090728724769,
+      "kappa_0": 2.8877423389618513,
+      "ratio_k1_over_k0": 0.33628660693515766,
+      "ratio_ci95": [
+        0.21118197431937233,
+        0.7287126236158624
+      ],
+      "delta_tavtigian_pts": 1.4882948740363358,
+      "delta_pts_ci95": [
+        0.4322013709523209,
+        2.1236638319149743
+      ],
+      "boot_valid": 5000
+    },
+    {
+      "truth": "t_hold",
+      "pair": "PP3xPP2",
+      "n1": 3907,
+      "n0": 1847,
+      "count_A_d1": 1552,
+      "count_B_d1": 347,
+      "count_AB_d1": 285,
+      "count_A_d0": 78,
+      "count_B_d0": 20,
+      "count_AB_d0": 1,
+      "pA_d1": 0.397235730739698,
+      "pB_d1": 0.08881494753007423,
+      "pAB_d1": 0.07294599436908114,
+      "pA_d0": 0.04223064428803465,
+      "pB_d0": 0.010828370330265295,
+      "pAB_d0": 0.0005414185165132648,
+      "kappa_1": 2.067602647137467,
+      "kappa_0": 1.1839743589743592,
+      "ratio_k1_over_k0": 1.7463238384052235,
+      "ratio_ci95": [
+        0.46726373852703273,
+        2.5448783116800664
+      ],
+      "delta_tavtigian_pts": -0.7613783223201712,
+      "delta_pts_ci95": [
+        -1.2756483006206631,
+        1.0390861894425085
+      ],
+      "boot_valid": 3128
+    },
+    {
+      "truth": "t_hold",
+      "pair": "PM1xPM2",
+      "n1": 3907,
+      "n0": 1847,
+      "count_A_d1": 455,
+      "count_B_d1": 3497,
+      "count_AB_d1": 387,
+      "count_A_d0": 24,
+      "count_B_d0": 82,
+      "count_AB_d0": 3,
+      "pA_d1": 0.11645764013309444,
+      "pB_d1": 0.8950601484514973,
+      "pAB_d1": 0.09905298182748912,
+      "pA_d0": 0.012994044396318355,
+      "pB_d0": 0.04439631835408771,
+      "pAB_d0": 0.0016242555495397943,
+      "kappa_1": 0.9502707187008017,
+      "kappa_0": 2.815548780487805,
+      "ratio_k1_over_k0": 0.3375081708000681,
+      "ratio_ci95": [
+        0.15405989337566148,
+        1.0954893612144705
+      ],
+      "delta_tavtigian_pts": 1.483343057068941,
+      "delta_pts_ci95": [
+        -0.12455060350013428,
+        2.55436857928182
+      ],
+      "boot_valid": 4732
+    }
+  ],
+  "stratified_sensitivity_pp3_pm1": {
+    "missense_only_pooled": {
+      "truth": "t_func",
+      "pair": "PP3xPM1",
+      "n1": 1255,
+      "n0": 243,
+      "count_A_d1": 951,
+      "count_B_d1": 331,
+      "count_AB_d1": 244,
+      "count_A_d0": 55,
+      "count_B_d0": 18,
+      "count_AB_d0": 12,
+      "pA_d1": 0.7577689243027889,
+      "pB_d1": 0.26374501992031874,
+      "pAB_d1": 0.1944223107569721,
+      "pA_d0": 0.22633744855967078,
+      "pB_d0": 0.07407407407407407,
+      "pAB_d0": 0.04938271604938271,
+      "kappa_1": 0.9728033140500856,
+      "kappa_0": 2.9454545454545453,
+      "ratio_k1_over_k0": 0.33027273007873276,
+      "ratio_ci95": [
+        0.2335534927661544,
+        0.48917099108664414
+      ],
+      "delta_tavtigian_pts": 1.5129384127101286,
+      "delta_pts_ci95": [
+        0.9765125816954761,
+        1.9861532722355748
+      ],
+      "boot_valid": 5000
+    },
+    "missense_pm1_genes_pooled": {
+      "truth": "t_func",
+      "pair": "PP3xPM1",
+      "n1": 886,
+      "n0": 198,
+      "count_A_d1": 687,
+      "count_B_d1": 331,
+      "count_AB_d1": 244,
+      "count_A_d0": 51,
+      "count_B_d0": 18,
+      "count_AB_d0": 12,
+      "pA_d1": 0.7753950338600452,
+      "pB_d1": 0.37358916478555304,
+      "pAB_d1": 0.27539503386004516,
+      "pA_d0": 0.25757575757575757,
+      "pB_d0": 0.09090909090909091,
+      "pAB_d0": 0.06060606060606061,
+      "kappa_1": 0.9506897628376805,
+      "kappa_0": 2.588235294117647,
+      "ratio_k1_over_k0": 0.36731195382364923,
+      "ratio_ci95": [
+        0.2600794268482226,
+        0.5375047389647669
+      ],
+      "delta_tavtigian_pts": 1.3677776856113526,
+      "delta_pts_ci95": [
+        0.8478317347410524,
+        1.8392401170702546
+      ],
+      "boot_valid": 5000
+    },
+    "missense_matched_genes_pooled": {
+      "truth": "t_func",
+      "pair": "PP3xPM1",
+      "n1": 707,
+      "n0": 198,
+      "count_A_d1": 581,
+      "count_B_d1": 219,
+      "count_AB_d1": 186,
+      "count_A_d0": 51,
+      "count_B_d0": 18,
+      "count_AB_d0": 12,
+      "pA_d1": 0.8217821782178217,
+      "pB_d1": 0.30975954738330974,
+      "pAB_d1": 0.26308345120226306,
+      "pA_d0": 0.25757575757575757,
+      "pB_d0": 0.09090909090909091,
+      "pAB_d0": 0.06060606060606061,
+      "kappa_1": 1.03350387852781,
+      "kappa_0": 2.588235294117647,
+      "ratio_k1_over_k0": 0.3993083167039265,
+      "ratio_ci95": [
+        0.2885032395004155,
+        0.5961747266466364
+      ],
+      "delta_tavtigian_pts": 1.2537137761199084,
+      "delta_pts_ci95": [
+        0.7063535642065017,
+        1.6975939427548936
+      ],
+      "boot_valid": 5000
+    },
+    "missense_within_gene_stratified": {
+      "n_matched_genes": 32,
+      "matched_genes": [
+        "ABCD1",
+        "ACADVL",
+        "ACVRL1",
+        "BMPR2",
+        "CTLA4",
+        "DICER1",
+        "ENG",
+        "F8",
+        "F9",
+        "GAA",
+        "GALT",
+        "GCK",
+        "GUCY2D",
+        "HNF1A",
+        "HNF4A",
+        "IDUA",
+        "ITGA2B",
+        "ITGB3",
+        "KCNQ1",
+        "LDLR",
+        "OTC",
+        "PAH",
+        "PIK3CA",
+        "PTEN",
+        "PTPN11",
+        "RPE65",
+        "RUNX1",
+        "RYR1",
+        "SERPINC1",
+        "SOS1",
+        "TP53",
+        "VHL"
+      ],
+      "n1": 707,
+      "n0": 198,
+      "obs_AB_d1": 186,
+      "exp_AB_d1": 179.483,
+      "obs_AB_d0": 12,
+      "exp_AB_d0": 5.2313,
+      "kappa_1_strat": 1.0363,
+      "kappa_0_strat": 2.2939,
+      "ratio_k1_over_k0": 0.4518,
+      "ratio_ci95": [
+        0.3337,
+        0.7143
+      ],
+      "delta_tavtigian_pts": 1.0851,
+      "delta_pts_ci95": [
+        0.4595,
+        1.4987
+      ],
+      "boot_valid": 5000
+    }
+  },
+  "clinvar": {
+    "total_scvs": 6907064,
+    "pure_code_scvs": 51210,
+    "pure_code_pct": 0.7414,
+    "richards_vs_tavtigian_discordant": 11024,
+    "richards_vs_tavtigian_pct": 21.527,
+    "unreproducible_strict": 1741,
+    "unreproducible_pct": 3.4,
+    "ophth_panel_gene_count": 39,
+    "ophth_panel_genes": [
+      "ABCA4",
+      "AIPL1",
+      "BEST1",
+      "CACNA1F",
+      "CEP290",
+      "CHM",
+      "CNGB1",
+      "CRB1",
+      "CYP1B1",
+      "EYS",
+      "FOXC1",
+      "FRMD7",
+      "GPR143",
+      "GUCY2D",
+      "MYOC",
+      "NR2E3",
+      "NYX",
+      "OCA2",
+      "OPA1",
+      "OPTN",
+      "PAX6",
+      "PDE6B",
+      "PITX2",
+      "PROM1",
+      "PRPH2",
+      "RDH12",
+      "RHO",
+      "RP1",
+      "RP2",
+      "RPE65",
+      "RPGR",
+      "RS1",
+      "TBK1",
+      "TCF4",
+      "TGFBI",
+      "TYR",
+      "USH2A",
+      "VSX1",
+      "WFS1"
+    ],
+    "ophth_ird_pure_scvs": 345,
+    "ophth_ird_unreproducible_scvs": 21,
+    "ophth_ird_unreproducible_by_gene": {
+      "TYR": 4,
+      "ABCA4": 4,
+      "PAX6": 3,
+      "NR2E3": 2,
+      "USH2A": 2,
+      "WFS1": 2,
+      "CEP290": 1,
+      "RP2": 1,
+      "TCF4": 1,
+      "OPA1": 1
+    },
+    "ophth_ird_examples": [
+      {
+        "var_id": "3772",
+        "scv": "SCV004099254.1",
+        "gene": "TYR",
+        "submitter": "Greenwood Genetic Center Diagnostic Laboratories, Greenwood Genetic Center",
+        "date_eval": "Jul 28, 2023",
+        "reported": "Pathogenic",
+        "desc": "PM2, PM3_VeryStrong, PP1, PP3",
+        "richards_std": "Likely Pathogenic",
+        "tav_std": "Likely Pathogenic",
+        "tav_pts": 8,
+        "review_status": "criteria provided, single submitter"
+      },
+      {
+        "var_id": "3778",
+        "scv": "SCV007126090.1",
+        "gene": "TYR",
+        "submitter": "Greenwood Genetic Center Diagnostic Laboratories, Greenwood Genetic Center",
+        "date_eval": "Apr 28, 2025",
+        "reported": "VUS",
+        "desc": "PS3, PP5, PM3",
+        "richards_std": "Likely Pathogenic",
+        "tav_std": "Likely Pathogenic",
+        "tav_pts": 7,
+        "review_status": "criteria provided, single submitter"
+      },
+      {
+        "var_id": "3779",
+        "scv": "SCV007126089.1",
+        "gene": "TYR",
+        "submitter": "Greenwood Genetic Center Diagnostic Laboratories, Greenwood Genetic Center",
+        "date_eval": "Apr 28, 2025",
+        "reported": "VUS",
+        "desc": "PS3, PP5, PM3",
+        "richards_std": "Likely Pathogenic",
+        "tav_std": "Likely Pathogenic",
+        "tav_pts": 7,
+        "review_status": "criteria provided, single submitter"
+      },
+      {
+        "var_id": "5530",
+        "scv": "SCV002556562.2",
+        "gene": "NR2E3",
+        "submitter": "Genetics and Molecular Pathology, SA Pathology",
+        "date_eval": "Feb 03, 2021",
+        "reported": "Likely Pathogenic",
+        "desc": "PS3",
+        "richards_std": "VUS",
+        "tav_std": "VUS",
+        "tav_pts": 4,
+        "review_status": "criteria provided, single submitter"
+      },
+      {
+        "var_id": "7888",
+        "scv": "SCV001976708.1",
+        "gene": "ABCA4",
+        "submitter": "Laboratory of Medical Genetics, National & Kapodistrian University of Athens",
+        "date_eval": "Oct 01, 2021",
+        "reported": "Pathogenic",
+        "desc": "PM1, PM3, PM5, PP2, PP3, PP5",
+        "richards_std": "Likely Pathogenic",
+        "tav_std": "Likely Pathogenic",
+        "tav_pts": 9,
+        "review_status": "criteria provided, single submitter"
+      },
+      {
+        "var_id": "48355",
+        "scv": "SCV001976661.1",
+        "gene": "USH2A",
+        "submitter": "Laboratory of Medical Genetics, National & Kapodistrian University of Athens",
+        "date_eval": "Oct 01, 2021",
+        "reported": "Pathogenic",
+        "desc": "PM1, PM2, PP3, PP5",
+        "richards_std": "Likely Pathogenic",
+        "tav_std": "Likely Pathogenic",
+        "tav_pts": 6,
+        "review_status": "criteria provided, single submitter"
+      },
+      {
+        "var_id": "92867",
+        "scv": "SCV001976835.1",
+        "gene": "ABCA4",
+        "submitter": "Laboratory of Medical Genetics, National & Kapodistrian University of Athens",
+        "date_eval": "Oct 05, 2021",
+        "reported": "Pathogenic",
+        "desc": "PM1, PM2, PM5, PP3, PP5",
+        "richards_std": "Likely Pathogenic",
+        "tav_std": "Likely Pathogenic",
+        "tav_pts": 8,
+        "review_status": "criteria provided, single submitter"
+      },
+      {
+        "var_id": "99439",
+        "scv": "SCV001976836.1",
+        "gene": "ABCA4",
+        "submitter": "Laboratory of Medical Genetics, National & Kapodistrian University of Athens",
+        "date_eval": "Oct 05, 2021",
+        "reported": "Pathogenic",
+        "desc": "PM1, PM2, PM5, PP3, PP5",
+        "richards_std": "Likely Pathogenic",
+        "tav_std": "Likely Pathogenic",
+        "tav_pts": 8,
+        "review_status": "criteria provided, single submitter"
+      },
+      {
+        "var_id": "99527",
+        "scv": "SCV001976766.1",
+        "gene": "TYR",
+        "submitter": "Laboratory of Medical Genetics, National & Kapodistrian University of Athens",
+        "date_eval": "Oct 01, 2021",
+        "reported": "Pathogenic",
+        "desc": "PM1, PM2, PP2, PP4, PP5",
+        "richards_std": "Likely Pathogenic",
+        "tav_std": "Likely Pathogenic",
+        "tav_pts": 7,
+        "review_status": "criteria provided, single submitter"
+      },
+      {
+        "var_id": "130748",
+        "scv": "SCV004226970.2",
+        "gene": "WFS1",
+        "submitter": "Mayo Clinic Laboratories, Mayo Clinic",
+        "date_eval": "May 14, 2025",
+        "reported": "Likely Benign",
+        "desc": "BA1, BS2, PP3",
+        "richards_std": "Benign",
+        "tav_std": "Benign",
+        "tav_pts": -11,
+        "review_status": "criteria provided, single submitter"
+      },
+      {
+        "var_id": "136727",
+        "scv": "SCV007302981.1",
+        "gene": "CEP290",
+        "submitter": "Mayo Clinic Laboratories, Mayo Clinic",
+        "date_eval": "Dec 27, 2024",
+        "reported": "Likely Benign",
+        "desc": "BS1, BS2, BP4, BP7",
+        "richards_std": "Benign",
+        "tav_std": "Benign",
+        "tav_pts": -10,
+        "review_status": "criteria provided, single submitter"
+      },
+      {
+        "var_id": "391202",
+        "scv": "SCV007309517.1",
+        "gene": "USH2A",
+        "submitter": "Mayo Clinic Laboratories, Mayo Clinic",
+        "date_eval": "May 07, 2025",
+        "reported": "Likely Benign",
+        "desc": "PM2_supporting",
+        "richards_std": "VUS",
+        "tav_std": "VUS",
+        "tav_pts": 1,
+        "review_status": "criteria provided, single submitter"
+      },
+      {
+        "var_id": "866516",
+        "scv": "SCV001976707.1",
+        "gene": "ABCA4",
+        "submitter": "Laboratory of Medical Genetics, National & Kapodistrian University of Athens",
+        "date_eval": "Oct 01, 2021",
+        "reported": "Pathogenic",
+        "desc": "PM1, PM3, PM5, PP2, PP3, PP5",
+        "richards_std": "Likely Pathogenic",
+        "tav_std": "Likely Pathogenic",
+        "tav_pts": 9,
+        "review_status": "criteria provided, single submitter"
+      },
+      {
+        "var_id": "987748",
+        "scv": "SCV001448196.3",
+        "gene": "PAX6",
+        "submitter": "Laboratory of Genetic Epidemiology, Research Centre for Medical Genetics",
+        "date_eval": "Nov 30, 2020",
+        "reported": "Likely Pathogenic",
+        "desc": "PP3, PS3, PM2, PS3, PS2, PP4",
+        "richards_std": "Pathogenic",
+        "tav_std": "Pathogenic",
+        "tav_pts": 16,
+        "review_status": "no assertion criteria provided"
+      },
+      {
+        "var_id": "988072",
+        "scv": "SCV001449117.2",
+        "gene": "PAX6",
+        "submitter": "Genetics Department, University Hospital of Toulouse",
+        "date_eval": "Nov 26, 2020",
+        "reported": "Pathogenic",
+        "desc": "PS2, PM1, PM2, PP3",
+        "richards_std": "Likely Pathogenic",
+        "tav_std": "Likely Pathogenic",
+        "tav_pts": 9,
+        "review_status": "criteria provided, single submitter"
+      },
+      {
+        "var_id": "988073",
+        "scv": "SCV001449118.2",
+        "gene": "PAX6",
+        "submitter": "Genetics Department, University Hospital of Toulouse",
+        "date_eval": "Nov 26, 2020",
+        "reported": "Pathogenic",
+        "desc": "PM1, PM2, PM5, PP1, PP3",
+        "richards_std": "Likely Pathogenic",
+        "tav_std": "Likely Pathogenic",
+        "tav_pts": 8,
+        "review_status": "criteria provided, single submitter"
+      },
+      {
+        "var_id": "1299576",
+        "scv": "SCV001976817.1",
+        "gene": "WFS1",
+        "submitter": "Laboratory of Medical Genetics, National & Kapodistrian University of Athens",
+        "date_eval": "Oct 05, 2021",
+        "reported": "Pathogenic",
+        "desc": "PM1, PM2, PM5, PP3, PP5",
+        "richards_std": "Likely Pathogenic",
+        "tav_std": "Likely Pathogenic",
+        "tav_pts": 8,
+        "review_status": "criteria provided, single submitter"
+      },
+      {
+        "var_id": "1299649",
+        "scv": "SCV001976982.1",
+        "gene": "RP2",
+        "submitter": "Laboratory of Medical Genetics, National & Kapodistrian University of Athens",
+        "date_eval": "Oct 01, 2021",
+        "reported": "Likely Pathogenic",
+        "desc": "PM2, PP3, PP4, PP5",
+        "richards_std": "VUS",
+        "tav_std": "VUS",
+        "tav_pts": 5,
+        "review_status": "criteria provided, single submitter"
+      },
+      {
+        "var_id": "3239981",
+        "scv": "SCV007594654.1",
+        "gene": "NR2E3",
+        "submitter": "Medical Molecular Genetics Department, National Research Center",
+        "date_eval": "Jan 02, 2026",
+        "reported": "Likely Pathogenic",
+        "desc": "PVS1, PM2, PP5",
+        "richards_std": "Pathogenic",
+        "tav_std": "Pathogenic",
+        "tav_pts": 11,
+        "review_status": "criteria provided, single submitter"
+      },
+      {
+        "var_id": "3384032",
+        "scv": "SCV005420560.1",
+        "gene": "TCF4",
+        "submitter": "Dubai Health Genomic Medicine Center, Dubai Health",
+        "date_eval": "Oct 04, 2024",
+        "reported": "Likely Pathogenic",
+        "desc": "PVS1,PM2,PP1",
+        "richards_std": "Pathogenic",
+        "tav_std": "Pathogenic",
+        "tav_pts": 11,
+        "review_status": "criteria provided, single submitter"
+      },
+      {
+        "var_id": "4684760",
+        "scv": "SCV007320555.1",
+        "gene": "OPA1",
+        "submitter": "Mayo Clinic Laboratories, Mayo Clinic",
+        "date_eval": "Aug 19, 2025",
+        "reported": "Likely Benign",
+        "desc": "PM2_supporting",
+        "richards_std": "VUS",
+        "tav_std": "VUS",
+        "tav_pts": 1,
+        "review_status": "criteria provided, single submitter"
+      }
+    ],
+    "top_submitters_unreproducible": [
+      {
+        "submitter": "Mayo Clinic Laboratories, Mayo Clinic",
+        "unreproducible": 977,
+        "total_pure": 34588,
+        "pct": 2.82
+      },
+      {
+        "submitter": "Molecular Diagnostic Laboratory for Inherited Cardiovascular Disease, Montreal Heart Institute",
+        "unreproducible": 189,
+        "total_pure": 2840,
+        "pct": 6.65
+      },
+      {
+        "submitter": "Laboratory of Medical Genetics, National & Kapodistrian University of Athens",
+        "unreproducible": 159,
+        "total_pure": 839,
+        "pct": 18.95
+      },
+      {
+        "submitter": "Dubai Health Genomic Medicine Center, Dubai Health",
+        "unreproducible": 58,
+        "total_pure": 532,
+        "pct": 10.9
+      },
+      {
+        "submitter": "Daryl Scott Lab, Baylor College of Medicine",
+        "unreproducible": 55,
+        "total_pure": 746,
+        "pct": 7.37
+      },
+      {
+        "submitter": "Genetics Laboratory, UDIAT-Centre Diagn\u00f2stic, Hospital Universitari Parc Tauli",
+        "unreproducible": 43,
+        "total_pure": 350,
+        "pct": 12.29
+      },
+      {
+        "submitter": "Greenwood Genetic Center Diagnostic Laboratories, Greenwood Genetic Center",
+        "unreproducible": 34,
+        "total_pure": 4339,
+        "pct": 0.78
+      },
+      {
+        "submitter": "Cambridge Genomics Laboratory, East Genomic Laboratory Hub, NHS Genomic Medicine Service",
+        "unreproducible": 25,
+        "total_pure": 1022,
+        "pct": 2.45
+      },
+      {
+        "submitter": "Department of Otolaryngology \u2013 Head & Neck Surgery, Cochlear Implant Center",
+        "unreproducible": 21,
+        "total_pure": 428,
+        "pct": 4.91
+      },
+      {
+        "submitter": "Genetics Laboratory, Great Ormond Street Hospital NHS Foundation Trust, North Thames Genomic Laboratory Hub",
+        "unreproducible": 17,
+        "total_pure": 1422,
+        "pct": 1.2
+      },
+      {
+        "submitter": "Lildballe Lab, Aarhus University Hospital",
+        "unreproducible": 17,
+        "total_pure": 54,
+        "pct": 31.48
+      },
+      {
+        "submitter": "Kariminejad - Najmabadi Pathology & Genetics Center",
+        "unreproducible": 17,
+        "total_pure": 416,
+        "pct": 4.09
+      },
+      {
+        "submitter": "Institute of Human Genetics, University of Leipzig Medical Center",
+        "unreproducible": 11,
+        "total_pure": 25,
+        "pct": 44.0
+      },
+      {
+        "submitter": "Solve-RD Consortium",
+        "unreproducible": 10,
+        "total_pure": 60,
+        "pct": 16.67
+      },
+      {
+        "submitter": "Institute of Rare Diseases, West China Hospital, Sichuan University",
+        "unreproducible": 9,
+        "total_pure": 903,
+        "pct": 1.0
+      }
+    ],
+    "top_directions": [
+      {
+        "direction": "Likely Benign | R=Benign, T=Benign",
+        "count": 482
+      },
+      {
+        "direction": "Pathogenic | R=Likely Pathogenic, T=Likely Pathogenic",
+        "count": 297
+      },
+      {
+        "direction": "Benign | R=Likely Benign, T=Likely Benign",
+        "count": 219
+      },
+      {
+        "direction": "Likely Pathogenic | R=VUS, T=VUS",
+        "count": 162
+      },
+      {
+        "direction": "Likely Pathogenic | R=Pathogenic, T=Pathogenic",
+        "count": 149
+      },
+      {
+        "direction": "VUS | R=Likely Benign, T=Likely Benign",
+        "count": 104
+      },
+      {
+        "direction": "Likely Benign | R=VUS, T=VUS",
+        "count": 89
+      },
+      {
+        "direction": "Pathogenic | R=VUS, T=VUS",
+        "count": 46
+      },
+      {
+        "direction": "VUS | R=Likely Pathogenic, T=Likely Pathogenic",
+        "count": 45
+      },
+      {
+        "direction": "Benign | R=VUS, T=Likely Benign",
+        "count": 41
+      },
+      {
+        "direction": "VUS | R=Benign, T=Benign",
+        "count": 34
+      },
+      {
+        "direction": "VUS | R=Benign, T=Likely Benign",
+        "count": 25
+      },
+      {
+        "direction": "Pathogenic | R=VUS, T=Likely Pathogenic",
+        "count": 17
+      },
+      {
+        "direction": "VUS | R=Pathogenic, T=Likely Pathogenic",
+        "count": 10
+      },
+      {
+        "direction": "VUS | R=Pathogenic, T=Pathogenic",
+        "count": 7
+      }
+    ],
+    "unreproducible_by_year": {
+      "Unknown": 1741
+    },
+    "precision_audit_200": {
+      "seed": 20261217,
+      "unrep_sample_n": 100,
+      "conc_sample_n": 100,
+      "clean_distinct_base_unrep": 100,
+      "dup_base_in_unrep_sample": 0,
+      "clopper_pearson_95ci": [
+        0.9638,
+        1.0
+      ],
+      "clean_distinct_base_conc": 100,
+      "dup_base_in_conc_sample": 0,
+      "clopper_pearson_95ci_conc": [
+        0.9638,
+        1.0
+      ],
+      "sample_unrep_first20": [
+        {
+          "var_id": "2202750",
+          "scv": "SCV004225765.2",
+          "gene": "UROD",
+          "submitter": "Mayo Clinic Laboratories, Mayo Clinic",
+          "date_eval": "Mar 17, 2025",
+          "reported": "Pathogenic",
+          "desc": "PP3, PP4, PM2_supporting, PS3, PS4_moderate",
+          "richards_std": "Likely Pathogenic",
+          "tav_std": "Likely Pathogenic",
+          "tav_pts": 9,
+          "review_status": "criteria provided, single submitter"
+        },
+        {
+          "var_id": "410948",
+          "scv": "SCV007313602.1",
+          "gene": "RB1",
+          "submitter": "Mayo Clinic Laboratories, Mayo Clinic",
+          "date_eval": "Jan 24, 2025",
+          "reported": "Likely Benign",
+          "desc": "BS1, BS2",
+          "richards_std": "Benign",
+          "tav_std": "Benign",
+          "tav_pts": -8,
+          "review_status": "criteria provided, single submitter"
+        },
+        {
+          "var_id": "198573",
+          "scv": "SCV001713712.2",
+          "gene": "CLN6",
+          "submitter": "Mayo Clinic Laboratories, Mayo Clinic",
+          "date_eval": "Aug 13, 2025",
+          "reported": "Likely Benign",
+          "desc": "BS1, BS2",
+          "richards_std": "Benign",
+          "tav_std": "Benign",
+          "tav_pts": -8,
+          "review_status": "criteria provided, single submitter"
+        },
+        {
+          "var_id": "196320",
+          "scv": "SCV007304600.1",
+          "gene": "TMEM216",
+          "submitter": "Mayo Clinic Laboratories, Mayo Clinic",
+          "date_eval": "Aug 05, 2025",
+          "reported": "Likely Benign",
+          "desc": "BA1, BP4",
+          "richards_std": "Benign",
+          "tav_std": "Benign",
+          "tav_pts": -9,
+          "review_status": "criteria provided, single submitter"
+        },
+        {
+          "var_id": "3381021",
+          "scv": "SCV005413777.1",
+          "gene": "DNAH11",
+          "submitter": "Mayo Clinic Laboratories, Mayo Clinic",
+          "date_eval": "Nov 02, 2023",
+          "reported": "Likely Pathogenic",
+          "desc": "PM2, PVS1_moderate",
+          "richards_std": "VUS",
+          "tav_std": "VUS",
+          "tav_pts": 4,
+          "review_status": "criteria provided, single submitter"
+        },
+        {
+          "var_id": "3765675",
+          "scv": "SCV005874007.1",
+          "gene": "FOXP1",
+          "submitter": "Greenwood Genetic Center Diagnostic Laboratories, Greenwood Genetic Center",
+          "date_eval": "Sep 30, 2024",
+          "reported": "Likely Pathogenic",
+          "desc": "PVS1, PM2, PM6",
+          "richards_std": "Pathogenic",
+          "tav_std": "Pathogenic",
+          "tav_pts": 12,
+          "review_status": "criteria provided, single submitter"
+        },
+        {
+          "var_id": "3384016",
+          "scv": "SCV005420495.1",
+          "gene": "NF1",
+          "submitter": "Dubai Health Genomic Medicine Center, Dubai Health",
+          "date_eval": "Oct 04, 2024",
+          "reported": "Likely Pathogenic",
+          "desc": "PVS1,PM2,PM6",
+          "richards_std": "Pathogenic",
+          "tav_std": "Pathogenic",
+          "tav_pts": 12,
+          "review_status": "criteria provided, single submitter"
+        },
+        {
+          "var_id": "42713",
+          "scv": "SCV005412319.1",
+          "gene": "MYBPC3",
+          "submitter": "Mayo Clinic Laboratories, Mayo Clinic",
+          "date_eval": "Mar 01, 2024",
+          "reported": "VUS",
+          "desc": "BS1, BP4, PS4_moderate",
+          "richards_std": "Likely Benign",
+          "tav_std": "Likely Benign",
+          "tav_pts": -3,
+          "review_status": "criteria provided, single submitter"
+        },
+        {
+          "var_id": "95388",
+          "scv": "SCV007311478.1",
+          "gene": "SEC23B",
+          "submitter": "Mayo Clinic Laboratories, Mayo Clinic",
+          "date_eval": "Feb 19, 2025",
+          "reported": "Likely Benign",
+          "desc": "BS1, BS2, PP3",
+          "richards_std": "Benign",
+          "tav_std": "Benign",
+          "tav_pts": -7,
+          "review_status": "criteria provided, single submitter"
+        },
+        {
+          "var_id": "511926",
+          "scv": "SCV006069021.1",
+          "gene": "FLNC",
+          "submitter": "Molecular Diagnostic Laboratory for Inherited Cardiovascular Disease, Montreal Heart Institute",
+          "date_eval": "Apr 09, 2025",
+          "reported": "Benign",
+          "desc": "BS1",
+          "richards_std": "VUS",
+          "tav_std": "Likely Benign",
+          "tav_pts": -4,
+          "review_status": "criteria provided, single submitter"
+        },
+        {
+          "var_id": "904395",
+          "scv": "SCV007325054.1",
+          "gene": "HFE",
+          "submitter": "Mayo Clinic Laboratories, Mayo Clinic",
+          "date_eval": "Feb 24, 2025",
+          "reported": "Likely Benign",
+          "desc": "BS1, BS2, BP7",
+          "richards_std": "Benign",
+          "tav_std": "Benign",
+          "tav_pts": -9,
+          "review_status": "criteria provided, single submitter"
+        },
+        {
+          "var_id": "1222",
+          "scv": "SCV002573769.2",
+          "gene": "SEC23B",
+          "submitter": "Mayo Clinic Laboratories, Mayo Clinic",
+          "date_eval": "Jul 21, 2023",
+          "reported": "Pathogenic",
+          "desc": "PP3",
+          "richards_std": "VUS",
+          "tav_std": "VUS",
+          "tav_pts": 1,
+          "review_status": "criteria provided, single submitter"
+        },
+        {
+          "var_id": "255738",
+          "scv": "SCV007299676.1",
+          "gene": "PEX6",
+          "submitter": "Mayo Clinic Laboratories, Mayo Clinic",
+          "date_eval": "Aug 26, 2025",
+          "reported": "Likely Benign",
+          "desc": "BA1, BS2",
+          "richards_std": "Benign",
+          "tav_std": "Benign",
+          "tav_pts": -12,
+          "review_status": "criteria provided, single submitter"
+        },
+        {
+          "var_id": "285338",
+          "scv": "SCV001976687.1",
+          "gene": "ANO5",
+          "submitter": "Laboratory of Medical Genetics, National & Kapodistrian University of Athens",
+          "date_eval": "Oct 01, 2021",
+          "reported": "Likely Pathogenic",
+          "desc": "PM3, PP2, PP3, PP5, BS2",
+          "richards_std": "VUS",
+          "tav_std": "VUS",
+          "tav_pts": 1,
+          "review_status": "criteria provided, single submitter"
+        },
+        {
+          "var_id": "789681",
+          "scv": "SCV007327507.1",
+          "gene": "NEFH",
+          "submitter": "Mayo Clinic Laboratories, Mayo Clinic",
+          "date_eval": "Oct 31, 2024",
+          "reported": "Likely Benign",
+          "desc": "BA1",
+          "richards_std": "Benign",
+          "tav_std": "Benign",
+          "tav_pts": -8,
+          "review_status": "criteria provided, single submitter"
+        },
+        {
+          "var_id": "261563",
+          "scv": "SCV005412906.2",
+          "gene": "IFIH1",
+          "submitter": "Mayo Clinic Laboratories, Mayo Clinic",
+          "date_eval": "Jun 05, 2025",
+          "reported": "VUS",
+          "desc": "BS1, BS2, PP3, PS3_supporting",
+          "richards_std": "Benign",
+          "tav_std": "Likely Benign",
+          "tav_pts": -6,
+          "review_status": "criteria provided, single submitter"
+        },
+        {
+          "var_id": "301508",
+          "scv": "SCV007302163.1",
+          "gene": "ACTA2",
+          "submitter": "Mayo Clinic Laboratories, Mayo Clinic",
+          "date_eval": "Apr 06, 2022",
+          "reported": "Benign",
+          "desc": "BS1, BP4, BP7",
+          "richards_std": "Likely Benign",
+          "tav_std": "Likely Benign",
+          "tav_pts": -6,
+          "review_status": "criteria provided, single submitter"
+        },
+        {
+          "var_id": "334167",
+          "scv": "SCV007321940.1",
+          "gene": "APOB",
+          "submitter": "Mayo Clinic Laboratories, Mayo Clinic",
+          "date_eval": "Apr 15, 2022",
+          "reported": "Benign",
+          "desc": "BS1, BP4, BP7",
+          "richards_std": "Likely Benign",
+          "tav_std": "Likely Benign",
+          "tav_pts": -6,
+          "review_status": "criteria provided, single submitter"
+        },
+        {
+          "var_id": "3897009",
+          "scv": "SCV006075268.1",
+          "gene": "SLC52A2",
+          "submitter": "Kariminejad - Najmabadi Pathology & Genetics Center",
+          "date_eval": "Apr 13, 2022",
+          "reported": "Likely Pathogenic",
+          "desc": "PM2, PVS1, PP4",
+          "richards_std": "Pathogenic",
+          "tav_std": "Pathogenic",
+          "tav_pts": 11,
+          "review_status": "criteria provided, single submitter"
+        },
+        {
+          "var_id": "925285",
+          "scv": "SCV007649938.1",
+          "gene": "PCSK9",
+          "submitter": "Cambridge Genomics Laboratory, East Genomic Laboratory Hub, NHS Genomic Medicine Service",
+          "date_eval": "Jun 25, 2026",
+          "reported": "Likely Benign",
+          "desc": "BS1_Strong,BS4",
+          "richards_std": "Benign",
+          "tav_std": "Benign",
+          "tav_pts": -8,
+          "review_status": "criteria provided, single submitter"
+        }
+      ],
+      "sample_conc_first10": [
+        {
+          "var_id": "46633",
+          "scv": "SCV007326459.1",
+          "gene": "TTN",
+          "submitter": "Mayo Clinic Laboratories, Mayo Clinic",
+          "date_eval": "Aug 24, 2023",
+          "reported": "Benign",
+          "desc": "BS1, BS2, BP4",
+          "richards_std": "Benign",
+          "tav_std": "Benign",
+          "tav_pts": -9,
+          "review_status": "criteria provided, single submitter"
+        },
+        {
+          "var_id": "1760447",
+          "scv": "SCV006070222.1",
+          "gene": "ALPK3",
+          "submitter": "Molecular Diagnostic Laboratory for Inherited Cardiovascular Disease, Montreal Heart Institute",
+          "date_eval": "Apr 09, 2025",
+          "reported": "Likely Benign",
+          "desc": "BP6;BP7",
+          "richards_std": "Likely Benign",
+          "tav_std": "Likely Benign",
+          "tav_pts": -2,
+          "review_status": "criteria provided, single submitter"
+        },
+        {
+          "var_id": "138893",
+          "scv": "SCV007305516.1",
+          "gene": "RARS2",
+          "submitter": "Mayo Clinic Laboratories, Mayo Clinic",
+          "date_eval": "Aug 20, 2025",
+          "reported": "Likely Benign",
+          "desc": "BS1, BP4, BP7",
+          "richards_std": "Likely Benign",
+          "tav_std": "Likely Benign",
+          "tav_pts": -6,
+          "review_status": "criteria provided, single submitter"
+        },
+        {
+          "var_id": "1163172",
+          "scv": "SCV001713894.1",
+          "gene": "SPTA1",
+          "submitter": "Mayo Clinic Laboratories, Mayo Clinic",
+          "date_eval": "Jan 18, 2020",
+          "reported": "Pathogenic",
+          "desc": "PVS1, PM2, PP5",
+          "richards_std": "Pathogenic",
+          "tav_std": "Pathogenic",
+          "tav_pts": 11,
+          "review_status": "criteria provided, single submitter"
+        },
+        {
+          "var_id": "2505229",
+          "scv": "SCV003932240.1",
+          "gene": "TCF7L2",
+          "submitter": "Greenwood Genetic Center Diagnostic Laboratories, Greenwood Genetic Center",
+          "date_eval": "Jan 19, 2023",
+          "reported": "VUS",
+          "desc": "PM2",
+          "richards_std": "VUS",
+          "tav_std": "VUS",
+          "tav_pts": 2,
+          "review_status": "criteria provided, single submitter"
+        },
+        {
+          "var_id": "475582",
+          "scv": "SCV007327543.1",
+          "gene": "MORC2",
+          "submitter": "Mayo Clinic Laboratories, Mayo Clinic",
+          "date_eval": "Mar 03, 2023",
+          "reported": "Benign",
+          "desc": "BS1, BS2, BP4, BP7",
+          "richards_std": "Benign",
+          "tav_std": "Benign",
+          "tav_pts": -10,
+          "review_status": "criteria provided, single submitter"
+        },
+        {
+          "var_id": "4980",
+          "scv": "SCV002525753.2",
+          "gene": "ABCG5",
+          "submitter": "Mayo Clinic Laboratories, Mayo Clinic",
+          "date_eval": "Aug 15, 2025",
+          "reported": "Pathogenic",
+          "desc": "PP1_strong, PM3_strong, PS3_supporting",
+          "richards_std": "Pathogenic",
+          "tav_std": "Likely Pathogenic",
+          "tav_pts": 9,
+          "review_status": "criteria provided, single submitter"
+        },
+        {
+          "var_id": "328894",
+          "scv": "SCV007312799.1",
+          "gene": "TYROBP",
+          "submitter": "Mayo Clinic Laboratories, Mayo Clinic",
+          "date_eval": "Mar 24, 2023",
+          "reported": "Benign",
+          "desc": "BS1, BS2, BP4, BP7",
+          "richards_std": "Benign",
+          "tav_std": "Benign",
+          "tav_pts": -10,
+          "review_status": "criteria provided, single submitter"
+        },
+        {
+          "var_id": "2692448",
+          "scv": "SCV004244469.1",
+          "gene": "ASH1L",
+          "submitter": "Greenwood Genetic Center Diagnostic Laboratories, Greenwood Genetic Center",
+          "date_eval": "Nov 07, 2023",
+          "reported": "VUS",
+          "desc": "PM2, PP3, PP2",
+          "richards_std": "VUS",
+          "tav_std": "VUS",
+          "tav_pts": 4,
+          "review_status": "criteria provided, single submitter"
+        },
+        {
+          "var_id": "2441244",
+          "scv": "SCV004227803.1",
+          "gene": "EPB41",
+          "submitter": "Mayo Clinic Laboratories, Mayo Clinic",
+          "date_eval": "Jun 06, 2022",
+          "reported": "VUS",
+          "desc": "PP3",
+          "richards_std": "VUS",
+          "tav_std": "VUS",
+          "tav_pts": 1,
+          "review_status": "criteria provided, single submitter"
+        }
+      ]
+    }
+  },
+  "vci": {
+    "commit": "e8635c17557e9b7ccb3775b19034ede5c0ac6cb3",
+    "sha256": "e530b781acc8c34034fe57cd0b3ef86fbb0564085539857abbd305983c706797",
+    "total_lines": 235,
+    "pvs_ge_2_lines": [
+      93,
+      95,
+      97
+    ],
+    "conflict_lines": [
+      137,
+      143
+    ],
+    "benign_moderate_mentions": [],
+    "erepo_benign_moderate_or_vs_count": 0
+  }
+}

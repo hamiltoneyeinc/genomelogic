@@ -1,0 +1,38 @@
+'GenomeLogic.evalRules_mono_of_allGe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenomeLogic.repairGe_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenomeLogic.evalRules_le_repairGe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenomeLogic.evalAdditivePoints_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenomeLogic.evalSignedPoints_mono_nonneg_added' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenomeLogic.orderedIntervalPartition_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenomeLogic.orderedIntervalPartition_no_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenomeLogic.conservativeEnvelope_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenomeLogic.conservativeEnvelope_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenomeLogic.conservativeEnvelope_greatest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenomeLogic.conservativeEnvelope_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenomeLogic.upperClosure_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenomeLogic.upperClosure_can_exceed_L' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenomeLogic.bayes_factor_dependence_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenomeLogic.naive_overstates_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenomeLogic.naive_exact_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenomeLogic.posterior_odds_collapse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenomeLogic.pp3_pm1_lp_threshold_collapse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenomeLogic.correlated_bayes_nonmonotone_of_strong_dependence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenomeLogic.Witnesses.gn001_base_acmg_nonmonotone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenomeLogic.Witnesses.gfap_2132009_gn157_nonmonotone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenomeLogic.Witnesses.gfap_16171_gn157_nonmonotone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenomeLogic.Witnesses.gamt_2446459_gn026_nonmonotone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenomeLogic.Witnesses.lztr1_2078744_gn094_nonmonotone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenomeLogic.Witnesses.pten_7833_gn003_nonmonotone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenomeLogic.Witnesses.mecp2_143406_gn036_nonmonotone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenomeLogic.Witnesses.atm_3033_gn020_nonmonotone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GenomeLogic.Witnesses.conservative_envelope_downgrades_buggy_spec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenomeLogic.Witnesses.glaucoma_tp53_pointRules_inversion_bug' does not depend on any axioms
+'GenomeLogic.Witnesses.xlird_gn165_pointRules_inversion_bug' does not depend on any axioms
+'GenomeLogic.Witnesses.richards_vs_tavtigian_exact_discordance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GenomeLogic.Witnesses.vci_vs_gn001_divergence' depends on axioms: [propext, Classical.choice, Quot.sound]

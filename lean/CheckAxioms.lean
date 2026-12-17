@@ -1,0 +1,34 @@
+import GenomeLogic
+
+#print axioms GenomeLogic.evalRules_mono_of_allGe
+#print axioms GenomeLogic.repairGe_mono
+#print axioms GenomeLogic.evalRules_le_repairGe
+#print axioms GenomeLogic.evalAdditivePoints_mono
+#print axioms GenomeLogic.evalSignedPoints_mono_nonneg_added
+#print axioms GenomeLogic.orderedIntervalPartition_mono
+#print axioms GenomeLogic.orderedIntervalPartition_no_overlap
+#print axioms GenomeLogic.conservativeEnvelope_mono
+#print axioms GenomeLogic.conservativeEnvelope_le
+#print axioms GenomeLogic.conservativeEnvelope_greatest
+#print axioms GenomeLogic.conservativeEnvelope_unique
+#print axioms GenomeLogic.upperClosure_mono
+#print axioms GenomeLogic.upperClosure_can_exceed_L
+#print axioms GenomeLogic.bayes_factor_dependence_exact
+#print axioms GenomeLogic.naive_overstates_iff
+#print axioms GenomeLogic.naive_exact_iff
+#print axioms GenomeLogic.posterior_odds_collapse
+#print axioms GenomeLogic.pp3_pm1_lp_threshold_collapse
+#print axioms GenomeLogic.correlated_bayes_nonmonotone_of_strong_dependence
+#print axioms GenomeLogic.Witnesses.gn001_base_acmg_nonmonotone
+#print axioms GenomeLogic.Witnesses.gfap_2132009_gn157_nonmonotone
+#print axioms GenomeLogic.Witnesses.gfap_16171_gn157_nonmonotone
+#print axioms GenomeLogic.Witnesses.gamt_2446459_gn026_nonmonotone
+#print axioms GenomeLogic.Witnesses.lztr1_2078744_gn094_nonmonotone
+#print axioms GenomeLogic.Witnesses.pten_7833_gn003_nonmonotone
+#print axioms GenomeLogic.Witnesses.mecp2_143406_gn036_nonmonotone
+#print axioms GenomeLogic.Witnesses.atm_3033_gn020_nonmonotone
+#print axioms GenomeLogic.Witnesses.conservative_envelope_downgrades_buggy_spec
+#print axioms GenomeLogic.Witnesses.glaucoma_tp53_pointRules_inversion_bug
+#print axioms GenomeLogic.Witnesses.xlird_gn165_pointRules_inversion_bug
+#print axioms GenomeLogic.Witnesses.richards_vs_tavtigian_exact_discordance
+#print axioms GenomeLogic.Witnesses.vci_vs_gn001_divergence

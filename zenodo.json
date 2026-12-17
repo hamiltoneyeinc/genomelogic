@@ -1,0 +1,27 @@
+{
+  "title": "Formal Analysis and Structural Audit of Clinical Variant Classification Specifications: Non-Monotonicity, Operator-Inversion Defects, and Proxy-Labelled Evidence Double-Counting in NIH/ClinGen and ClinVar",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "version": "1.0.0",
+  "description": "Formal Lean 4.33.1 analysis (32 kernel-checked theorems, standard axioms only, leanchecker exit 0), standalone cspec-lint JSON audit and repair CLI, independent 77-check verifier (0 discrepancies), and full empirical audit of 260 live NIH/ClinGen CSpec RuleSets, VCI PathogenicityCalculator.js, 14,305 active 3-star ClinGen eRepo curations, and 6,907,064 ClinVar submissions (December 2026 pinned snapshots). Identifies 19/23 non-monotone mainRules templates (75/90 RuleSets, 28 live 3-star curations), 15/54 pointRules Rule 4 operator inversions (including TP53 GN009, Glaucoma GN019/GN104, and X-linked IRD GN165), within-gene stratified missense PP3 x PM1 dependence (kappa_1/kappa_0 = 0.452, 95% CI [0.334, 0.714], +1.09 pts across 32 matched genes) beneath Pejaver's 4-point cap (984/1,070 curations at or below 4 pts), and 1,741/51,210 unreproducible pure-code ClinVar submissions.",
+  "creators": [
+    {
+      "name": "Hamilton, Christopher",
+      "orcid": "0009-0007-5367-8615",
+      "affiliation": "Independent Clinical Researcher"
+    }
+  ],
+  "keywords": [
+    "Clinical Genomics",
+    "ACMG/AMP Guidelines",
+    "ClinGen CSpec",
+    "ClinVar",
+    "Formal Verification",
+    "Lean 4",
+    "Monotonicity",
+    "Ophthalmic Genetics",
+    "Variant Interpretation"
+  ],
+  "license": "MIT",
+  "access_right": "open"
+}

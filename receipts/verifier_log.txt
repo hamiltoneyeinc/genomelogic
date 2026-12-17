@@ -1,0 +1,80 @@
+=== INDEPENDENT CLEAN-ROOM VERIFIER: GENOMELOGIC (FULL COVERAGE) ===
+  [PASS] sha256(all_svi_rulesets.json): got=6f980c839a204601aa7998ab9920e781eab505cf1f0a0c6aca1c079e69e20b5c expected=6f980c839a204601aa7998ab9920e781eab505cf1f0a0c6aca1c079e69e20b5c
+  [PASS] sha256(erepo_all.tsv): got=2329307ecfce0d7e5df1fbb7fab7e9cce192e3e6b8a2f8fc440ac59788424673 expected=2329307ecfce0d7e5df1fbb7fab7e9cce192e3e6b8a2f8fc440ac59788424673
+  [PASS] sha256(submission_summary.txt.gz): got=6ab90edcbad020f9800b4a6cef06d2a1947c1eaed0ff85b44943337b18cf75e3 expected=6ab90edcbad020f9800b4a6cef06d2a1947c1eaed0ff85b44943337b18cf75e3
+  [PASS] sha256(PathogenicityCalculator.js): got=e530b781acc8c34034fe57cd0b3ef86fbb0564085539857abbd305983c706797 expected=e530b781acc8c34034fe57cd0b3ef86fbb0564085539857abbd305983c706797
+  [PASS] cspec.n_svi_docs: got=252 expected=252
+  [PASS] cspec.n_rulesets: got=260 expected=260
+  [PASS] cspec.n_main_only: got=89 expected=89
+  [PASS] cspec.n_point_only: got=53 expected=53
+  [PASS] cspec.n_both: got=1 expected=1
+  [PASS] cspec.n_empty: got=117 expected=117
+  [PASS] cspec.n_main_explicit_only: got=70 expected=70
+  [PASS] cspec.n_main_partition_fallback: got=20 expected=20
+  [PASS] cspec.op_eq1: got=1721 expected=1721
+  [PASS] cspec.op_eq2: got=229 expected=229
+  [PASS] cspec.op_eq3: got=6 expected=6
+  [PASS] cspec.n_distinct_templates: got=23 expected=23
+  [PASS] cspec.l2_admissible_path_verified: got=75 expected=75
+  [PASS] cspec.l2_path_explicit_only: got=55 expected=55
+  [PASS] cspec.l2_path_partition_fallback: got=20 expected=20
+  [PASS] cspec.l2_p_to_vus: got=60 expected=60
+  [PASS] cspec.l2_lp_to_vus: got=15 expected=15
+  [PASS] cspec.l2_path_templates: got=19 expected=19
+  [PASS] cspec.l2_ben_verified: got=7 expected=7
+  [PASS] cspec.l2_ben_templates: got=3 expected=3
+  [PASS] cspec.pointRules_neg2_inversions: got=6 expected=6
+  [PASS] cspec.pointRules_neg1_inversions: got=9 expected=9
+  [PASS] cspec.pointRules_total_inversions: got=15 expected=15
+  [PASS] post_repair.mainRules_eq_remaining: got=0 expected=0
+  [PASS] post_repair.pointRules_defective_remaining: got=0 expected=0
+  [PASS] erepo.n_active_curations: got=14305 expected=14305
+  [PASS] erepo.n_unparsed_tokens: got=0 expected=0
+  [PASS] erepo.richards_vs_tavtigian_discordant: got=1422 expected=1422
+  [PASS] erepo.live_nonmono_hits: got=28 expected=28
+  [PASS] erepo.defective_rs_with_live_hit: got=9 expected=9
+  [PASS] erepo.live_chronology_post_approval: got=4 expected=4
+  [PASS] erepo.live_chronology_same_day: got=1 expected=1
+  [PASS] erepo.repaired_ge_matches_assertion: got=15 expected=15
+  [PASS] erepo.pejaver_total: got=1070 expected=1070
+  [PASS] erepo.pejaver_gt4: got=86 expected=86
+  [PASS] erepo.pejaver_eq4: got=159 expected=159
+  [PASS] erepo.pejaver_lt4: got=825 expected=825
+  [PASS] kappa[t_func:PP3xPM1].ratio: got=0.327784 expected=0.327784
+  [PASS] kappa[t_func:PP3xPM1].dpts: got=1.523267 expected=1.523267
+  [PASS] kappa[t_func:PP3xPM2].ratio: got=0.717651 expected=0.717651
+  [PASS] kappa[t_func:PP3xPM2].dpts: got=0.45309 expected=0.45309
+  [PASS] kappa[t_func:PP3xPP2].ratio: got=0.728075 expected=0.728075
+  [PASS] kappa[t_func:PP3xPP2].dpts: got=0.433397 expected=0.433397
+  [PASS] kappa[t_func:PM1xPM2].ratio: got=0.709713 expected=0.709713
+  [PASS] kappa[t_func:PM1xPM2].dpts: got=0.468281 expected=0.468281
+  [PASS] kappa[t_hold:PP3xPM1].ratio: got=0.14623 expected=0.14623
+  [PASS] kappa[t_hold:PP3xPM1].dpts: got=2.625604 expected=2.625604
+  [PASS] kappa[t_hold:PP3xPM2].ratio: got=0.336287 expected=0.336287
+  [PASS] kappa[t_hold:PP3xPM2].dpts: got=1.488295 expected=1.488295
+  [PASS] kappa[t_hold:PP3xPP2].ratio: got=1.746324 expected=1.746324
+  [PASS] kappa[t_hold:PP3xPP2].dpts: got=-0.761378 expected=-0.761378
+  [PASS] kappa[t_hold:PM1xPM2].ratio: got=0.337508 expected=0.337508
+  [PASS] kappa[t_hold:PM1xPM2].dpts: got=1.483343 expected=1.483343
+  [PASS] stratified_missense.n_genes: got=32 expected=32
+  [PASS] stratified_missense.ratio: got=0.4518 expected=0.4518
+  [PASS] clinvar.total_scvs: got=6907064 expected=6907064
+  [PASS] clinvar.pure_code_scvs: got=51210 expected=51210
+  [PASS] clinvar.richards_vs_tavtigian_discordant: got=11024 expected=11024
+  [PASS] clinvar.unreproducible_strict: got=1741 expected=1741
+  [PASS] clinvar.ophth_pure_scvs: got=345 expected=345
+  [PASS] clinvar.ophth_unreproducible_scvs: got=21 expected=21
+  [PASS] clinvar.ophth_n_genes_hit: got=10 expected=10
+  [PASS] clinvar.top_lab[Mayo Clinic Laborato].unrep: got=977 expected=977
+  [PASS] clinvar.top_lab[Mayo Clinic Laborato].total_pure: got=34588 expected=34588
+  [PASS] clinvar.top_lab[Molecular Diagnostic].unrep: got=189 expected=189
+  [PASS] clinvar.top_lab[Molecular Diagnostic].total_pure: got=2840 expected=2840
+  [PASS] clinvar.top_lab[Laboratory of Medica].unrep: got=159 expected=159
+  [PASS] clinvar.top_lab[Laboratory of Medica].total_pure: got=839 expected=839
+  [PASS] clinvar.audit_200.clean_unrep: got=100 expected=100
+  [PASS] clinvar.audit_200.clean_conc: got=100 expected=100
+  [PASS] vci.total_lines: got=235 expected=235
+  [PASS] vci.pvs_ge_2_lines: got=[93, 95, 97] expected=[93, 95, 97]
+  [PASS] vci.conflict_lines: got=[137, 143] expected=[137, 143]
+
+TOTAL CHECKS: 77 | TOTAL DISCREPANCIES: 0

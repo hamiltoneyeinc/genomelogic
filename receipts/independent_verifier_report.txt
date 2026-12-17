@@ -1,0 +1,25 @@
+=== INDEPENDENT CLEAN-ROOM VERIFIER: GENOMELOGIC ===
+  [PASS] sha256(all_svi_rulesets.json): got=6f980c839a204601aa7998ab9920e781eab505cf1f0a0c6aca1c079e69e20b5c expected=6f980c839a204601aa7998ab9920e781eab505cf1f0a0c6aca1c079e69e20b5c
+  [PASS] sha256(erepo_all.tsv): got=2329307ecfce0d7e5df1fbb7fab7e9cce192e3e6b8a2f8fc440ac59788424673 expected=2329307ecfce0d7e5df1fbb7fab7e9cce192e3e6b8a2f8fc440ac59788424673
+  [PASS] sha256(submission_summary.txt.gz): got=6ab90edcbad020f9800b4a6cef06d2a1947c1eaed0ff85b44943337b18cf75e3 expected=6ab90edcbad020f9800b4a6cef06d2a1947c1eaed0ff85b44943337b18cf75e3
+  [PASS] sha256(PathogenicityCalculator.js): got=e530b781acc8c34034fe57cd0b3ef86fbb0564085539857abbd305983c706797 expected=e530b781acc8c34034fe57cd0b3ef86fbb0564085539857abbd305983c706797
+  [PASS] cspec.n_svi_docs: got=252 expected=252
+  [PASS] cspec.n_rulesets: got=260 expected=260
+  [PASS] cspec.n_main_only: got=89 expected=89
+  [PASS] cspec.n_point_only: got=53 expected=53
+  [PASS] cspec.n_both: got=1 expected=1
+  [PASS] cspec.n_empty: got=117 expected=117
+  [PASS] cspec.op_eq1: got=1721 expected=1721
+  [PASS] cspec.op_eq2: got=229 expected=229
+  [PASS] cspec.op_eq3: got=6 expected=6
+  [PASS] cspec.pointRules_inverted_pathogenic_collision: got=15 expected=15
+  [PASS] erepo.n_active_curations: got=14305 expected=14305
+  [PASS] erepo.pejaver_total: got=1070 expected=1070
+  [PASS] erepo.pejaver_cap_active_gt4: got=86 expected=86
+  [PASS] kappa_func_PP3xPM1.n1: got=1855 expected=1855
+  [PASS] kappa_func_PP3xPM1.n0: got=311 expected=311
+  [PASS] kappa_func_PP3xPM1.ratio: got=0.327784 expected=0.327784
+  [PASS] kappa_func_PP3xPM1.delta_pts: got=1.523267 expected=1.523267
+  [PASS] clinvar.total_scvs: got=6907064 expected=6907064
+
+TOTAL DISCREPANCIES: 0

@@ -1,0 +1,50 @@
+{
+  "paper_id": "genomelogic",
+  "track": "OPEN_AUTHORITY_ONLY",
+  "release_action": "local_staging",
+  "require_stage_ready": true,
+  "launch_script_path": "/root/publication-kits/20261217-mega-breakthroughs/genomelogic/launch/launch_genomelogic.sh",
+  "owner_checklist_path": "/root/publication-kits/20261217-mega-breakthroughs/genomelogic/launch/OWNER_LAUNCH_CHECKLIST.md",
+  "identity": {
+    "x_rebranded": false,
+    "x_handle": "christo54708904",
+    "x_display_name": "normie4Life",
+    "x_rebrand_packet_path": "/root/publication-kits/20261215-breakthroughs/shared/x_rebrand_packet.md",
+    "orcid_id": "0009-0007-5367-8615",
+    "orcid_works_synced": false,
+    "openalex_attribution_verified": false,
+    "attribution_fix_packet_path": "/root/publication-kits/20261215-breakthroughs/shared/attribution_fix_packet.md"
+  },
+  "visual_proof_card": {
+    "path": "/root/publication-kits/20261217-mega-breakthroughs/genomelogic/figures/visual_proof_card.png",
+    "sha256": "5606aed71d1789b50493cfbfe0278fd682079959337c1c489d12bd06c4a9e9f9",
+    "width": 1280,
+    "height": 720,
+    "visually_verified": true
+  },
+  "channels": [
+    {
+      "channel": "x_thread",
+      "drafts_only": true,
+      "auto_send": false,
+      "auto_post": false,
+      "root_post_attaches_visual_card": true,
+      "target_window_et": "09:00-11:00 ET",
+      "draft_path": "/root/publication-kits/20261217-mega-breakthroughs/genomelogic/launch/draft_x_thread.md"
+    },
+    {
+      "channel": "show_hn",
+      "drafts_only": true,
+      "auto_send": false,
+      "auto_post": false,
+      "draft_path": "/root/publication-kits/20261217-mega-breakthroughs/genomelogic/launch/draft_show_hn.md"
+    },
+    {
+      "channel": "lean_zulip",
+      "drafts_only": true,
+      "auto_send": false,
+      "auto_post": false,
+      "draft_path": "/root/publication-kits/20261217-mega-breakthroughs/genomelogic/launch/draft_domain_community.md"
+    }
+  ]
+}
